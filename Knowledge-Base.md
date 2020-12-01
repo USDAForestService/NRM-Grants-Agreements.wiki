@@ -1,5 +1,5 @@
 **Q&A**
 
-1.What is X?
+1.What is Y?
 
-A. X is X*X/X
+A. Y is Y*Y/Y
