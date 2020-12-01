@@ -1,6 +1,7 @@
 **Problems & Potential Solutions**
 
-**Problems**
+**Problems** (Current State Assessment)
+
 1. Legacy System is being obsoleted
 2. Hard to get software patch and hardware upgrade
 3. Info security risk
@@ -9,7 +10,8 @@
 6. User interface, manual tasks-->inefficiency, ineffectiveness
 7.
 
-**Solutions**
+**Solutions**  (Business Value,  Info Security, Automation, Finance, GRC (Governance, Risks, Compliance))
+ 
 1. Eliminate, Simplify, Automate, Modernize
 2. Culture Change: Agile, Lean, CI/CD
 3. Migration Plan Approach ....modular, agile, CI/CD 
