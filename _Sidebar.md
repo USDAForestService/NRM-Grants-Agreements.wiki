@@ -4,7 +4,7 @@
 
 **PM (18F Internal)**
 
-* [Problems & Potential Solutions](https://github.com/donnykwan/hello-world/wiki/Problems-&-Potential-Solution)
+* [Problems & Potential Solutions](https://github.com/18F/NRM-Grants-Agreements/wiki/Problems-&-Potential-Solutions)
 * [Project Work Tracking](https://github.com/18F/NRM-Grants-Agreements/projects/1)
 * [Document Folders](https://drive.google.com/drive/folders/1QryiLPQ2Z8IXKYaDp9mlRJxkDr5kPHw9)
 * [Mural Project Planning](https://app.mural.co/t/gsa6/m/gsa6/1605566466024/b0d5b3e8e751df520a10d4ae4275ad6415740703)
