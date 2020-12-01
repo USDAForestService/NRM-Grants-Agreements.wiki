@@ -14,7 +14,7 @@
 
 * [Other Useful URLs](https://github.com/donnykwan/hello-world/wiki/Useful-URLs)
 
-**Partner Page (External)**
+**Partner(External)**
 * [Risk & Mitigation (External)](https://github.com/18F/NRM-Grants-Agreements/wiki/Risk-&-Mitigation-(External))
 * [Project Scope](https://docs.google.com/document/d/1ai1UFOi7dk1F8mGDATDlMpSmeIcqt2kQ98myfoP__B0/edit#heading=h.bj9snzr6yz25)
 * [USFS NRM G&A PA - 8-10 weeks #754](https://github.com/18F/staffing/issues/754)
