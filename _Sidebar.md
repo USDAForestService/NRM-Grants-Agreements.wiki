@@ -10,7 +10,7 @@
 * [Mural Project Planning](https://app.mural.co/t/gsa6/m/gsa6/1605566466024/b0d5b3e8e751df520a10d4ae4275ad6415740703)
 * [Risk & Mitigation Plan](https://docs.google.com/spreadsheets/d/1B5JW0yNDK3YsEluFjQ9szdMp-DfMHVqQPlEuY_sviUc/edit#gid=0)
 * [Running Notes](https://docs.google.com/document/d/1U-Auozuf2XSIHHdi6NPK7X7FjqIxNeEe6SuDq4zamEI/edit?ts=5fc53d86#heading=h.mzyfl0cnh173)
-* [Kickoff with Partner](https://docs.google.com/presentation/d/1V_C8UjC1j1Ro0pEenXr6wxIYmT76DU5NwfnqhHtYb4I/edit?ts=5fb5bb35#slide=id.g46c8ba97d9_0_283)
+
 
 * [Other Useful URLs](https://github.com/donnykwan/hello-world/wiki/Useful-URLs)
 
@@ -18,6 +18,7 @@
 * [Risk & Mitigation (External)](https://github.com/18F/NRM-Grants-Agreements/wiki/Risk-&-Mitigation-(External))
 * [Project Scope](https://docs.google.com/document/d/1ai1UFOi7dk1F8mGDATDlMpSmeIcqt2kQ98myfoP__B0/edit#heading=h.bj9snzr6yz25)
 * [USFS NRM G&A PA - 8-10 weeks #754](https://github.com/18F/staffing/issues/754)
+* [Kickoff with Partner](https://docs.google.com/presentation/d/1V_C8UjC1j1Ro0pEenXr6wxIYmT76DU5NwfnqhHtYb4I/edit?ts=5fb5bb35#slide=id.g46c8ba97d9_0_283)
 
 **Knowledge Base Q&A**
 * [Q&A](https://github.com/donnykwan/hello-world/wiki/Knowledge-Base)
