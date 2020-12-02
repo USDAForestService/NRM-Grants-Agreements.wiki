@@ -20,7 +20,7 @@
 * [USFS NRM G&A PA - 8-10 weeks #754](https://github.com/18F/staffing/issues/754)
 * [Kickoff with Partner](https://docs.google.com/presentation/d/1V_C8UjC1j1Ro0pEenXr6wxIYmT76DU5NwfnqhHtYb4I/edit?ts=5fb5bb35#slide=id.g46c8ba97d9_0_283)
 
-**Knowledge Base Q&A**
+**Knowledge Base**
 * [Q&A](https://github.com/donnykwan/hello-world/wiki/Knowledge-Base)
  
 **Development Space**
