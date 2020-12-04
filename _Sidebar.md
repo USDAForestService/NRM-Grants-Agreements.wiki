@@ -12,7 +12,7 @@
 * [Running Notes](https://docs.google.com/document/d/1U-Auozuf2XSIHHdi6NPK7X7FjqIxNeEe6SuDq4zamEI/edit?ts=5fc53d86#heading=h.mzyfl0cnh173)
 
 
-* [Other Useful URLs](https://github.com/donnykwan/hello-world/wiki/Useful-URLs)
+* [Other Useful URLs](https://github.com/18F/NRM-Grants-Agreements/wiki/Other-Useful-URLs)
 
 **Partner(External)**
 * [Risk & Mitigation (External)](https://github.com/18F/NRM-Grants-Agreements/wiki/Risk-&-Mitigation-(External))
