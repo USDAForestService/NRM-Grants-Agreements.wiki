@@ -22,7 +22,7 @@
 * [Kickoff with Partner](https://docs.google.com/presentation/d/1V_C8UjC1j1Ro0pEenXr6wxIYmT76DU5NwfnqhHtYb4I/edit?ts=5fb5bb35#slide=id.g46c8ba97d9_0_283)
 
 **Knowledge Base**
-* [Q&A](https://github.com/donnykwan/hello-world/wiki/Knowledge-Base)
+* [Q&A](https://github.com/18F/NRM-Grants-Agreements/wiki/Q&A)
  
 **Development Space**
 * [Placeholder](https://en.wikipedia.org/wiki/Agile_software_development)
