@@ -12,6 +12,7 @@
 * [Risk & Mitigation Plan](https://docs.google.com/spreadsheets/d/1B5JW0yNDK3YsEluFjQ9szdMp-DfMHVqQPlEuY_sviUc/edit#gid=0)
 * [Running Notes](https://docs.google.com/document/d/1U-Auozuf2XSIHHdi6NPK7X7FjqIxNeEe6SuDq4zamEI/edit?ts=5fc53d86#heading=h.mzyfl0cnh173)
 * [Top Line](https://docs.google.com/document/d/1Q6REFKy-38XR5uVRDSlP9w1R3jLoA9NISCWXx7r1Ea8/edit)
+* [G&A Team Health Check](https://docs.google.com/document/d/1jI-z2b2DoAwVDppz94WbiMMcPJfFPILdvCwkoUrv-xg/edit#)
 
 * [Other Useful URLs](https://github.com/18F/NRM-Grants-Agreements/wiki/Other-Useful-URLs)
 
