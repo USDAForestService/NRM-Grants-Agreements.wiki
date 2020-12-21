@@ -17,3 +17,4 @@
 * [About  Natural Resource Manager (NRM)](https://www.fs.usda.gov/managing-land/natural-resource-manager)
 * [ezFedGrants](https://www.aphis.usda.gov/aphis/ourfocus/business-services/financial-management-division/financial_services_branch/agreements_service_center/ezfedgrants/ezfed-job-aids#external-presentations) 
 * [AgCloud](https://www.vvlsystems.com/success-stories/u-s-department-of-agriculture-agcloud/)
+* [IIT & Governance for Open Forest Investment](https://drive.google.com/drive/folders/1_aKMVSuiTI0oYDKLeu9grxTsrNJH4N_S)
