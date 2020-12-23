@@ -4,7 +4,6 @@
 
 **PM (18F Internal)**
 
-* [Project Work Tracking](https://github.com/18F/NRM-Grants-Agreements/projects/1)
 * [Topline](https://docs.google.com/document/d/1Q6REFKy-38XR5uVRDSlP9w1R3jLoA9NISCWXx7r1Ea8/edit)
 * [Business Justification](https://docs.google.com/document/d/1QvFKYycxzzoXGLPEPxvGuHz4GLenJpH-yoTPLUy5D-Y/edit?ts=5fe0dc40)
 * [User Research](https://drive.google.com/drive/folders/1ksMnrFRDtBzZJwH3PrrczZHQgOkAUcIL)
