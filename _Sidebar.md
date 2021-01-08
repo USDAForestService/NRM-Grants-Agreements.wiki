@@ -17,7 +17,6 @@
 * [Other Useful URLs](https://github.com/18F/NRM-Grants-Agreements/wiki/Other-Useful-URLs)
 
 **Partner(External)**
-* [Risk & Mitigation (External)](https://github.com/18F/NRM-Grants-Agreements/wiki/Risk-&-Mitigation-(External))
 * [Project Scope](https://docs.google.com/document/d/1ai1UFOi7dk1F8mGDATDlMpSmeIcqt2kQ98myfoP__B0/edit#heading=h.bj9snzr6yz25)
 * [USFS NRM G&A PA - 8-10 weeks #754](https://github.com/18F/staffing/issues/754)
 * [Kickoff with Partner](https://docs.google.com/presentation/d/1V_C8UjC1j1Ro0pEenXr6wxIYmT76DU5NwfnqhHtYb4I/edit?ts=5fb5bb35#slide=id.g46c8ba97d9_0_283)
