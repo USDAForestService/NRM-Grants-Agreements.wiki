@@ -2,7 +2,7 @@
 
 ## 18F team
 * **Christine Bath**, product design
-*** Carter Baxter**, consulting engineer
+* **Carter Baxter**, consulting engineer
 * **Melissa Braxton**, UX, research, and design
 * **Mark Hopson**, acquisition specialist
 * **Neil Martinsen-Burrell**, consulting engineer
