@@ -1,4 +1,4 @@
-The team:
+## The team:
 
 * Uses sprint planning to commit to a set of issues achievable within a sprint
 * Maintains and abides by a shared definition of done
