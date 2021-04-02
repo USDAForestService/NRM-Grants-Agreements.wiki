@@ -3,7 +3,7 @@ Sprint 3, March 2021
 
 ## Executive Summary
 
-We conducted research to explore these [design hypotheses](##design-hypotheses) around the concept of personalized dashboards for NRM G&A users. Here’s what we learned in answer to the following overarching research questions:
+We conducted research to explore these [design hypotheses](#design-hypotheses) around the concept of personalized dashboards for NRM G&A users. Here’s what we learned in answer to the following overarching research questions:
 
 1. Will the natural customization enforced by the fact that different roles and individuals are assigned to pay attention to different things result in the right level of role-based customization?
    
