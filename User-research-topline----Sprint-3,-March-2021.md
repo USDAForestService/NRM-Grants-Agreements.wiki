@@ -1,5 +1,5 @@
 # User research topline
-Sprint 3 - March 2021
+Sprint 3, March 2021
 
 ## Executive Summary
 
