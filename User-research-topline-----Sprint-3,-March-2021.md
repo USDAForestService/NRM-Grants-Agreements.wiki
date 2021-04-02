@@ -196,16 +196,3 @@ Semi structured interviews with 5 participants: 2 program managers and 2 grants 
 **H1: We believe** that giving people individualized view into grants and agreements that are relevant to them will make it easier and faster for them to address issues that are waiting on their action.  
 
 **H2: We believe** that an overarching information architecture that organizes grants and agreements around the category **status** and then **time/due date** will help people find what they need to do more quickly. 
-
-
-
-
-
-
- 
-
-
-
-
-
-
