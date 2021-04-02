@@ -8,3 +8,6 @@
 * [Roles](https://github.com/18F/NRM-Grants-Agreements/wiki/Roles)
 * [Team practices](https://github.com/18F/NRM-Grants-Agreements/wiki/Team-practices)
 
+**User research**
+[User research topline (Sprint 3, March 2021)](https://github.com/18F/NRM-Grants-Agreements/wiki/User-research-topline-----Sprint-3,-March-2021)
+
