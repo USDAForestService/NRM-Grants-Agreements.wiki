@@ -15,7 +15,7 @@ We conducted research to explore these [design hypotheses](#design-hypotheses) a
 
 3. Do the list views we’ve designed have the potential to meet people’s needs? What’s missing? What’s on there now that’s not useful? 
   
-   **There’s potential, but a lot of room for improvement.** _We validated that certain pockets of information we suspected were valuable actually are, like tracking status and seeing agreements relevant to an individual. But, we identified many ways to improve how this information is structured and presented. This research helped us identify user needs to guide and prioritize work on the next iteration. _
+   **There’s potential, but a lot of room for improvement.** _We validated that certain pockets of information we suspected were valuable actually are, like tracking status and seeing agreements relevant to an individual. But, we identified many ways to improve how this information is structured and presented. This research helped us identify user needs to guide and prioritize work on the next iteration._
 
 ## User stories to de-risk in the E&I
 
