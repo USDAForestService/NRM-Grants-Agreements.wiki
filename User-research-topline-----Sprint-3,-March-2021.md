@@ -189,7 +189,7 @@ The Django admin app included a search bar at the top of the page that allowed f
 
 ## Appendix: Methods
 
-Semi structured interviews with 5 participants: 2 program managers and 2 grants specialists and 1 budget approver. Participants were asked to think aloud while and complete specific tasks using two different design artifacts: Mocks (tailored to the needs of [program managers](https://gsa.invisionapp.com/share/XT10L3LDUZJD#/448305145_Dashboard-1--pm--due), [grants specialists](https://gsa.invisionapp.com/share/P510L3L72TH6#/448307180_Dashboard-1--gm--due), [budget approvers](https://gsa.invisionapp.com/share/G610L5N8Q753#/screens/448322342_Dashboard-1--ba--due)) and Django Admin interface ([screenshots](https://gsa.invisionapp.com/share/NV10NNBV5JM9#/448940636_Django--list) | [live site](https://fs-nrm.app.cloud.gov/admin/grants/)). 
+Semi structured interviews with 5 participants: 2 program managers and 2 grants specialists and 1 budget approver. Participants were asked to think aloud while completing specific tasks using two different design artifacts: Mocks (tailored to the needs of [program managers](https://gsa.invisionapp.com/share/XT10L3LDUZJD#/448305145_Dashboard-1--pm--due), [grants specialists](https://gsa.invisionapp.com/share/P510L3L72TH6#/448307180_Dashboard-1--gm--due), [budget approvers](https://gsa.invisionapp.com/share/G610L5N8Q753#/screens/448322342_Dashboard-1--ba--due)) and Django Admin interface ([screenshots](https://gsa.invisionapp.com/share/NV10NNBV5JM9#/448940636_Django--list) | [live site](https://fs-nrm.app.cloud.gov/admin/grants/)). 
 
 ### Design hypotheses
 
