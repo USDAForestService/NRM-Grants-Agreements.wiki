@@ -1,5 +1,6 @@
 **Home**
 * [Background](https://github.com/18F/NRM-Grants-Agreements/wiki#background)
+* [Topline observations](https://github.com/18F/NRM-Grants-Agreements/wiki/Topline-observations)
 * [Problem statement](https://github.com/18F/NRM-Grants-Agreements/wiki#overarching-problem-statement)
 * [Product vision](https://github.com/18F/NRM-Grants-Agreements/wiki#product-vision)
 * [Product roadmap](https://github.com/18F/NRM-Grants-Agreements/wiki/Product-roadmap)
@@ -9,7 +10,6 @@
 * [Team practices](https://github.com/18F/NRM-Grants-Agreements/wiki/Team-practices)
 
 **User research**
-* [Topline observations](https://github.com/18F/NRM-Grants-Agreements/wiki/Topline-observations)
 * [Journey map](https://github.com/18F/NRM-Grants-Agreements/wiki/User-journey)
 * [March 2021 - User research topline](https://github.com/18F/NRM-Grants-Agreements/wiki/User-research-topline-----Sprint-3,-March-2021)
 
