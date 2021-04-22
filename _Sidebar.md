@@ -1,6 +1,8 @@
 **Home**
 * [Background](https://github.com/18F/NRM-Grants-Agreements/wiki#background)
 * [Problem statement](https://github.com/18F/NRM-Grants-Agreements/wiki#overarching-ga-problem-statement)
+* [Product vision](https://github.com/18F/NRM-Grants-Agreements/wiki#product-vision)
+* [Product roadmap](https://github.com/18F/NRM-Grants-Agreements/wiki/Product-roadmap)
 
 **How we work**
 * [Roles](https://github.com/18F/NRM-Grants-Agreements/wiki/Roles)
