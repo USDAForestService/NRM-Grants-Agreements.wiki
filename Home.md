@@ -2,11 +2,13 @@
 
 This repo contains documentation describing our collaboration with the United States Forest Service (USFS) focused on their Grants & Agreements (G&A) program. The wiki is designed to help the project team keep track of the overall project goals, progress to date, and learnings as we work. It is also intended to be a project landing page where stakeholders can access important and up-to-date project information.
 
-# Problem space
+# Background 
+
+## Problem space
 
 There is both a desire and technical need to modernize the legacy G&A application and migrate it to another platform that costs less to operate and is more flexible to policy mandates and evolving user needs. 
 
-## NRM must sunset the legacy technology stack.
+### NRM must sunset the legacy technology stack.
 
 NRM and the Forest Service CIO overall are in the process of modernizing their applications to get away from a vendor-dependent technology stack.
 
@@ -16,7 +18,7 @@ The legacy system is using an old, outdated version and support for that version
 
 The existing frontend application cannot be moved to a newer version within the existing technology stack, nor can it be used against a different database. As long as the existing application is running, NRM will not be off of the legacy stack, and the existing application will need to keep running until G&A staff are able to do their jobs using the new application.
 
-## G&A users need a system that is better tailored to their needs.
+### G&A users need a system that is better tailored to their needs.
 
 The G&A application was state of the art when it was first built more than 15 years ago. In the past decade, the information technology industry’s attitude to services and needs has changed. From user research, we [observed](https://app.mural.co/t/gsa6/m/gsa6/1610580999855/9f161bea82281600877df237c7ff2730d277f4a4) that:
 - People spend a lot of effort searching for basic information they can trust. 
@@ -25,7 +27,7 @@ The G&A application was state of the art when it was first built more than 15 ye
 - The design of the current tool matches the structure of the database, but not the users’ mental model.
 - Bottlenecks in the information flow can delay service to cooperators. 
 
-## Overarching problem statement
+### Overarching problem statement
 
 **We have observed that current processes...**
 - Are often opaque to G&A users and cooperators
@@ -47,7 +49,7 @@ The G&A application was state of the art when it was first built more than 15 ye
 
 
 ***
-# Overarching modernization goals
+## Overarching modernization goals
 
 The goal is to incrementally build a new, modern application with open-source technology on top of the existing database, and ultimately move to a new database once the new application can fully support the G&A workflow.
 
@@ -58,13 +60,13 @@ This new system will:
 * Be adaptable to evolving policy requirements.
 * Be accurate, and reflect real-time information.
 
-# Product vision
+## Product vision
 
 We are building a new user-friendly, fully digital, web-based application for USFS cooperators and FS staff across regions and stations to centrally and consistently manage agreements from beginning to end.
 
 It will intuitively guide users through the agreement creation and management process, ensuring that policy requirements are met while helping users find and act on information that is relevant to them so that they can focus on the project needs on the ground. 
 
-# Risks
+## Risks
 
 This project’s goals and roadmap are based on the following assumptions:
 - That a contract will be awarded to a vendor who will use agile methodologies to iteratively develop a new G&A application.
