@@ -2,88 +2,70 @@
 
 This repo contains documentation describing our collaboration with the United States Forest Service (USFS) focused on their Grants & Agreements (G&A) program. The wiki is designed to help the project team keep track of the overall project goals, progress to date, and learnings as we work. It is also intended to be a project landing page where stakeholders can access important and up-to-date project information.
 
-# Background
+# Problem space
 
-The NRM G&A application was state of the art when it was first built more than 15 years ago. In the past decade, the information technology industry’s attitude to services and needs has changed drastically. NRM has engaged [18F](https://18f.gsa.gov/) to **recommend a path forward** for an NRM G&A application that uses modern platforms and is more tailored to users’ needs. 
+There is both a desire and technical need to modernize the legacy G&A application and migrate it to another platform that costs less to operate and is more flexible to policy mandates and evolving user needs. 
 
-NRM’s G&A application has a user base of thousands of staff from the Office of Grants and Agreements (OG&A) and throughout the Forest Service. In our research, [we observed](https://docs.google.com/document/d/1p5q635ds7WN5LUA9E6S3Ylm_J5aG0vkCl-WmKbpLotI/edit#heading=h.tg0ibqef84tf) that users spend substantial time dealing with software problems that could be fixed with a more user-centered design.
+## NRM must sunset the legacy technology stack.
 
-## Current state
+NRM and the Forest Service CIO overall are in the process of modernizing their applications to get away from a vendor-dependent technology stack.
 
-The current application is a database-backed web application running on an Oracle ADF technology stack. This technology stack is the result of past technology modernizations. Oracle ADF will leave Premier Support with Oracle in August 2022 and transition to Extended Support through August 2025. 
+The current NRM G&A application has a proprietary database and a web application architecture. The frontend application also controls the business logic and determines what data and transformations are allowed for the objects that are represented in the database. 
 
-NRM and the Forest Service CIO overall are in the process of modernizing their applications to get away from a vendor-dependent technology stack. This effort is solely a technology update; it will not change the user experience of the application. For the past two years, Forest Service’s Office of Grants and Agreements has been planning to migrate NRM’s application onto shared software provided by the USDA called ezFedGrants (eFG). However, USDA has jettisoned plans to offer that service to any new agencies, including the Forest Service.
+The legacy system is using an old, outdated version and support for that version will shift into an extended support plan in August 2022. This support model is higher in cost, and will increase annually through August 2025. 
 
-## Future state 
+The existing frontend application cannot be moved to a newer version within the existing technology stack, nor can it be used against a different database. As long as the existing application is running, NRM will not be off of the legacy stack, and the existing application will need to keep running until G&A staff are able to do their jobs using the new application.
 
-After conducting research and analysis in the Path Analysis phase, 18F recommended that USFS **incrementally rebuild the G&A application**. This choice means building a new, modern application with open-source technology on top of the existing database, piece-by-piece using small vendor contracts with an ongoing, intensive product management role for NRM and OG&A.
+## G&A users need a system that is better tailored to their needs.
 
-This option is the least expensive, least risky and quickest path to deploying quality software that delivers value to Forest Service users and the business. It meets the greatest number of priorities across different parts of the organization. It’s also aligned with organizational direction toward modern technology practices, and can lead the broader agency in modernizing other applications that are nearing their end of life. 
+The G&A application was state of the art when it was first built more than 15 years ago. In the past decade, the information technology industry’s attitude to services and needs has changed. From user research, we [observed](https://app.mural.co/t/gsa6/m/gsa6/1610580999855/9f161bea82281600877df237c7ff2730d277f4a4) that:
+- People spend a lot of effort searching for basic information they can trust. 
+- The current system relies heavily on people to make sure everything is done right and can require manual attention. 
+- It’s easy to make errors, and errors are incredibly time and labor intensive to diagnose and fix. 
+- The design of the current tool matches the structure of the database, but not the users’ mental model.
+- Bottlenecks in the information flow can delay service to cooperators. 
 
-## Next steps
+## Overarching problem statement
 
-During the Experiment & Iterate (E&I) phase, 18F will work with USFS to chart a path forward to rebuild the G&A application, which will include:
+**We have observed that current processes...**
+- Are often opaque to G&A users and cooperators
+- Produce inconsistency, delays, difficulty getting information, and confusion for staff and cooperators
+- Are error-prone; errors are costly and time-consuming to fix
+- Lack sufficient validation and verification to avoid costly errors
+- Face significant software, architecture, contract and funding constraints that make it difficult to serve users and respond to new policies
+- Diffuse accountability and responsibility for delivering IT 
+- Are out of alignment with organizational goals to expand adoption of modern software practices
 
-* User research and developing user stories
-* Identifying a first slice of the application (a workflow, a process, a section of the application) that could be rebuilt
-* Product framing and roadmapping
-* Technical prototyping
-* Acquisition planning
-* Product Owner coaching
-
-***
-
-
-# Overarching G&A problem statement
-
-We have observed that current processes…
-* Are often opaque to G&A users and cooperators
-* Produce inconsistency, delays, difficulty getting information, and confusion for staff and cooperators
-* Are error-prone; errors are costly and time-consuming to fix
-* Software, architecture, contract and funding constraints make it difficult to serve users and respond to new policies
-* Diffuse accountability and responsibility for delivering IT 
-* Are out of alignment with organizational goals to expand adoption of modern software practices
-
-Which causes...
+**Which causes...**
 * wasted effort
 * funding delays
 * lost opportunities
+* faulty and untrustworthy data
 * employee and cooperator frustration
 * failed modernization attempts
 * uncertainty on what to do next
 
-# Topline
 
-As we continue to learn more about users, the current technology and acquisition landscape, and about USFS, we have documented our observations. This is a high-level summary of what’s stood out to us after the research and conversations we’ve had so far with Forest Service civil servants and contractors. We’d like to share these early observations to help bring you along in what we’re learning as our research progresses. We still have more research to do so some of these ideas may change as we learn more.
+***
+# Overarching modernization goals
 
-### Observations about users
-1. The current system relies heavily on people to make sure everything is done right.
-2. People spend a lot of effort searching for basic information they can trust.
-3. It’s easy to make errors, and errors are incredibly time and labor intensive to diagnose and fix.
-4. The design of the current tool matches the structure of the database, but not users’ mental model.
-5. G&A users don’t trust NRM to give them what they actually want.
+The goal is to incrementally build a new, modern application with open-source technology on top of the existing database, and ultimately move to a new database once the new application can fully support the G&A workflow.
 
-### Observations about the current technology
-6. There is a high cost in licenses and support to run the legacy system.
-7. The data involved is manageable in size.
-8. The G&A application has been evolved multiple times successfully in the past.
-9. The modernization process that is currently underway is very risky, but it may deliver some benefits.
-10. It isn’t possible to run the current Oracle ADF application on the NextGen database.
-11. The FS OCIO may not be ready for modern architectures.
-12. Until the NRM Grants and Agreements development team starts using GitHub as intended, they will see little benefit, and may even make things harder for themselves.
+This new system will:
+* Expand USFS adoption of modern software practices.
+* Support a fully digital workflow, reducing paper forms and manual, data entry. 
+* Be designed based on user needs and user-centered design principles.
+* Be adaptable to evolving policy requirements.
+* Be accurate, and reflect real-time information.
 
-### Observations about acquisition
-13. The Department of Agriculture IT Support Services (DAITSS) Blanket Purchase Agreement (BPA) may be required for software development services.
-14. The vendor pool will be limited if the DAITSS BPA is required.
+# Product vision
 
-### Observations about the organization
-15. Any path forward requires collaboration among NRM, CIO, OG&A, and the USDA OCFO. These groups will need to align on a shared goal.
-16. There seem to be different ideas on who actually has the authority to make decisions, who will own the long-term vision and who can lead toward a shared goal.
+We are building a new user-friendly, fully digital, web-based application for USFS cooperators and FS staff across regions and stations to centrally and consistently manage agreements from beginning to end.
 
-# User journey
+It will intuitively guide users through the agreement creation and management process, ensuring that policy requirements are met while helping users find and act on information that is relevant to them so that they can focus on the project needs on the ground. 
 
-We’ve created a [journey map](https://app.mural.co/t/gsa6/m/gsa6/1610580999855/9f161bea82281600877df237c7ff2730d277f4a4) based on our research so far. This will continue to evolve as we conduct more user research. It focuses on four key roles during the phases of planning, awarding, and executing grants and agreements.
+# Risks
 
-
-
-
+This project’s goals and roadmap are based on the following assumptions:
+- That a contract will be awarded to a vendor who will use agile methodologies to iteratively develop a new G&A application.
+- That the legacy NRM G&A application will be running in parallel until the end of module 3. After module 1, G&A users won’t need to navigate between the old and new systems, but there will be technical dependencies on the legacy system through module 3 development. 
