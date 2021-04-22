@@ -8,7 +8,7 @@
 
 **User research**
 * [Topline observations](https://github.com/18F/NRM-Grants-Agreements/wiki/Topline-observations)
-* [Journey map](https://github.com/18F/NRM-Grants-Agreements/wiki#overarching-ga-problem-statement)
+* [Journey map](https://github.com/18F/NRM-Grants-Agreements/wiki/User-journey)
 * [March 2021 - User research topline](https://github.com/18F/NRM-Grants-Agreements/wiki/User-research-topline-----Sprint-3,-March-2021)
 
 
