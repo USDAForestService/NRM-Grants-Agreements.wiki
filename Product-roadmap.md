@@ -126,7 +126,7 @@ M2 refinements, cooperator portal, legacy system will be sunset
 * Login.gov (or similar) integration for cooperator authentication
 * Migration to a new NRM database
 
-## In module 3, hat will legacy NRM G&A be used for?
+## In module 3, what will legacy NRM G&A be used for?
 By the end of module 3, **nothing**! The goal of module 3 is to sunset the legacy NRM G&A application. 
 
 ## Risks & dependencies
