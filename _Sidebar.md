@@ -4,6 +4,7 @@
 * [Problem statement](https://github.com/18F/NRM-Grants-Agreements/wiki#overarching-problem-statement)
 * [Product vision](https://github.com/18F/NRM-Grants-Agreements/wiki#product-vision)
 * [Product roadmap](https://github.com/18F/NRM-Grants-Agreements/wiki/Product-roadmap)
+* [Architecture Diagram](https://github.com/18F/NRM-Grants-Agreements/wiki/Module-1-data-flow-diagram)
 
 **How we work**
 * [Roles](https://github.com/18F/NRM-Grants-Agreements/wiki/Roles)
