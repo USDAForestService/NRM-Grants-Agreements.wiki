@@ -54,10 +54,9 @@ Electronic agreement creation, electronic approval workflow, personalized dashbo
 
 In an effort to launch a minimal viable product (MVP) in module 1, some current processes will not change and will continue to be done manually or in the legacy system. The goal is to iteratively migrate and add new functionality to the new system in each module. In M1, we will continue to use the legacy system for the following:
 * Closeouts
-* Aggregate reports - Module 1 will include a search interface for querying agreement data, but legacy NRM G&A will continue to be used for aggregate reporting until module 2, including:
+* Aggregate reports - Module 1 will include a search interface for querying agreement data, but legacy NRM G&A will continue to be used for aggregate reporting until module 2, including user view reports:
    * Upwards data compliance (e.g. Data Act file generation)
    * Reports generated from the Reports tab in NRM (canned reports)
-   * User view reports 
 * User role configuration (creating new logins, giving new privileges to users)
 * There will be a dependency on the legacy NRM G&A database.
 
