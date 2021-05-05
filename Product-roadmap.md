@@ -10,7 +10,7 @@ Based on an iterative, modular approach to building a new G&A system, we have br
 ## Module 1: G&A Pilot
 
 ## Goals
-* Develop and launch a pilot of a new grants and agreements management interface for FS staff that will support creating, approving, and managing grants and agreements.
+* Develop and launch a pilot of a new grants and agreements management interface for FS staff that will support creating, approving, managing, and closing out grants and agreements.
 * Reduce the dependency on the legacy system by leveraging the existing database and incrementally replacing the frontend application for the epics contained in this module. 
 
 ## Pilot assumptions
@@ -37,7 +37,7 @@ By the end of module 1, G&A staff will be able to administer pre-award and post-
 * Additional user experience improvements
 
 ## Key features
-Electronic agreement creation, electronic approval workflow, personalized dashboards, in-context guidance (helpful instructions, clearer error messages, and help/glossary), notifications
+Electronic agreement creation, provisions library, electronic approval workflow, personalized dashboards, in-context guidance (helpful instructions, clearer error messages, and help/glossary), notifications
 
 ## Key integrations
 * SAM.gov (for cooperator data)
@@ -53,7 +53,6 @@ Electronic agreement creation, electronic approval workflow, personalized dashbo
 ## In module 1, what will legacy NRM G&A be used for?
 
 In an effort to launch a minimal viable product (MVP) in module 1, some current processes will not change and will continue to be done manually or in the legacy system. The goal is to iteratively migrate and add new functionality to the new system in each module. In M1, we will continue to use the legacy system for the following:
-* Closeouts
 * Aggregate reports - Module 1 will include a search interface for querying agreement data, but legacy NRM G&A will continue to be used for aggregate reporting until module 2, including user view reports:
    * Upwards data compliance (e.g. Data Act file generation)
    * Reports generated from the Reports tab in NRM (canned reports)
@@ -71,7 +70,7 @@ In an effort to launch a minimal viable product (MVP) in module 1, some current 
 
 ## Goals
 * Expand G&A pilot by refining the user experience built in module 1.
-* Enhance support for aggregate reporting and closeouts. 
+* Enhance support for aggregate reporting, modifications, and closeouts. 
 * Further remove the dependency on the legacy system by integrating with and building new services (new FMMI integration, new role configuration service, electronic signature tool)
 
 ## Success scenarios
@@ -91,12 +90,14 @@ Refined M1 user experience, improved reporting with real-time financial data, ad
 * FMMI
 * RACA
 * Electronic signature service
+* Electronic file system
 
 ## In module 2, what will legacy NRM G&A be used for?
 * Continued dependency on the legacy NRM G&A database
 
 ## Risks & dependencies
 * We will need to consult with the FS Privacy Office to potentially update existing ATO documentation, and timelines to make these updates are unclear at this time.
+* A System of Record Notice (SORN) may be required for the new application. In M2, the team should identify if and at what point a SORT is necessary, as well as the process and timeline. 
 * In module 2, we expect to make some data structure changes to shift away from the new database. At this time, it’s unclear who will own this new database: NRM or a new vendor. 
 
 
@@ -106,7 +107,7 @@ Refined M1 user experience, improved reporting with real-time financial data, ad
 # Module 3: Cooperator portal and legacy NRM G&A sunset
 
 ## Goals
-* Fully reduce the dependency on the legacy system and sunset the legacy system entirely. 
+* Fully reduce the dependency on the legacy system and sunset the legacy system entirely. The new G&A application will guide G&A staff and cooperators through the grants and agreements lifecycle, from conception to closeout. 
 * Develop a new cooperator portal interface that will guide cooperators through submitting proposals as well as managing what’s required by them (reporting, checking on invoice approvals, etc). 
 
 ## Success scenarios
@@ -130,6 +131,7 @@ By the end of module 3, **nothing**! The goal of module 3 is to sunset the legac
 
 ## Risks & dependencies
 * Skynet has an ATO for modernizing the existing application, but it’s possible the cooperator portal will need a new ATO. If a new ATO is necessary, it’s unclear at this time how long this process will take.
+* A System of Record Notice (SORN) may be required for the new application. It’s unclear at this time how long this process will take. 
 * In order to sunset the legacy NRM G&A system, we will need to migrate to a new database, and it’s unclear who will own this: NRM or a new vendor. 
 
 
