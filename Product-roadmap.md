@@ -84,7 +84,7 @@ By the end of module 2, there will be less reliance on the legacy system on the 
 * Faster closeout process due to enhanced reporting based on real-time financial data. 
 
 ## Key features
-Refined M1 user experience, improved reporting with real-time financial data, admin interface, search optimization, SMS notifications, automatic closeouts
+Refined M1 user experience, draft proposal collaboration, improved reporting with real-time financial data, admin interface, search optimization, SMS notifications, automatic closeouts
 
 ## Key integrations
 * FMMI
