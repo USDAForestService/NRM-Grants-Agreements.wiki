@@ -3,9 +3,9 @@ Sprint 7, May 2021
 
 ## Executive summary
 
-We conducted research to explore these design hypotheses around the concept of **electronic proposal creation** and **personalized dashboards** for NRM G&A users. To explore these hypotheses, we created [these mock ups](https://gsa.invisionapp.com/console/share/9610WO0NRF7V/619008505) that focus on a refined dashboard concept, based on learnings from sprint Hen of Woods research, and an electronic proposal creation process. We observed 6 program managers using these mocks to complete tasks and we asked them open-ended questions to learn how they’d feel about more collaboration with Grants Management Specialists early in the proposal phase.
+We conducted research to explore these [design hypotheses](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#appendix-design-hypotheses) around the concept of **electronic proposal creation** and **personalized dashboards** for NRM G&A users. To explore these hypotheses, we created [these mock ups](https://gsa.invisionapp.com/console/share/9610WO0NRF7V/619008505) that focus on a refined dashboard concept, based on learnings from sprint Hen of Woods research, and an electronic proposal creation process. We observed 6 program managers using these mocks to complete tasks and we asked them open-ended questions to learn how they’d feel about more collaboration with Grants Management Specialists early in the proposal phase.
 
-Many of the refinements to the dashboard concept meet the Program Manager needs identified in sprint Hen of the Woods research, and we also got some ideas on how to make it even better. There’s a fair amount of work to be done to improve the proposal creation form, but we proved our initial hypothesis, and people liked the more progressive approach. 
+Many of the refinements to the dashboard concept meet the [Program Manager needs identified in sprint Hen of the Woods research](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#appendix-b-program-manager-dashboard-needs-statements), and we also got some ideas on how to make it even better. There’s a fair amount of work to be done to improve the proposal creation form, but we proved our initial hypothesis, and people liked the more progressive approach. 
 
 ## New user needs statements
 
@@ -220,7 +220,7 @@ While participants were generally enthusiastic about the idea for early collabor
 ### Dashboard
 #### Do our refinements to the dashboard better support users’ ability to focus and act on information that is relevant to them?
 
-Yes! While a few folks were a bit disoriented upon arriving at the dashboard, which looks significantly different than the current system, they quickly recovered and correctly interpreted what the page was for. In appendix b, we list Program Manager needs identified in the last round of research that are now met in the new design. 
+Yes! While a few folks were a bit disoriented upon arriving at the dashboard, which looks significantly different than the current system, they quickly recovered and correctly interpreted what the page was for. In [appendix b](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#appendix-b-program-manager-dashboard-needs-statements), we list Program Manager needs identified in the last round of research that are now met in the new design. 
 
 **What people loved**
 People loved being able to see so much information about their agreements at a glance. In particular, people were excited to see a proposal or agreement’s status, where something was in the approval process, and which steps were done vs. in progress. People also liked the addition of information on the agreement amount, remaining funds, and when an agreement would expire.  
@@ -307,7 +307,7 @@ People also questioned who was on the “team”in this context.
 | As a G&A user, I need to be able to easily review and approve final invoices and reports in order to ensure a timely closeout process. | **X**  | **--** | 
 | As a Program Manager / Budget Approver / Grant Technician / Grants Specialist, I need direct paths to complete actions specific to my role on a particular proposal, grant, or agreement when my action is required to move it forward. | :heavy_check_mark: | :heavy_check_mark: |
 | As a G&A user, I need to be able to see proposals, grants, and agreements that I’m not assigned to but that I’m interested in so that I can cover for my colleagues when they’re gone, and make sure things don’t fall through the cracks. | :heavy_check_mark:  | **X**  | 
-| As a G&A user, I need to be able to assign a G&A user as needed (e.g. when I’m on leave or on assignment) so that I can ensure my work is covered (e.g. invoices and budgets are approved) while I am out. | :heavy_check_mark:  | **X**  | 
+| As a G&A user, I need to be able to assign a G&A user as needed (e.g. when I’m on leave or on assignment) so that I can ensure my work is covered (e.g. invoices and budgets are approved) while I am out. | :heavy_check_mark:  | **[X](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#manage-team)**  | 
 | As a G&A user, I need to be able to see a proposal, grant, or agreement’s status, or where it’s at in the process, so that I can decide whether and how to act. | :heavy_check_mark: | :heavy_check_mark: |
 | As a G&A user, I need to see proposals, grants, and agreements that are created by me so that I can focus my attention and make sure they move forward. | **X**  | **--**  | 
 | As a G&A user, I need to see grants, and agreements that I’m assigned to so that I can focus my attention and make sure they move forward. | :heavy_check_mark: | :heavy_check_mark: |
