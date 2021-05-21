@@ -87,45 +87,47 @@ When it came to requesting commitments, one person said they’d need the abilit
 ##### Is there any information we’re asking program managers for that they won’t know at the time of proposal creation?
 Yes! There were a few questions that stood out as confusing or difficult for participants to answer at the time they’re creating a new proposal.
 
-One the overview page:
+On the overview page:
 * **Project description** could be more structured:
   * > “I wonder about project description: I would have a Q for GMS about what needs to go in there. It seems too open ended. I would want to > know how much I need to stick to particular set of language vs. off the top of my head “here’s what I think it will do”
   * > “Questions like this - the quality of the response are based on the experience of the person entering the information. If they work with > agreement instruments frequently or have relationships, they’ll have info to get the ball rolling but if they’re new or do it infrequently, ?> I’m not sure you would get the information necessary to start the process.”
+
 * **Proposed start date** tripped people up:
   * > “Proposed start date of agreement? Sometimes that is hard to switch in my mind.”
-  * > “Proposed start date is always hard. I always consider it a guesstimate. I’d wonder if I put a May date, but it's approved April, is it > a problem to get started in April?”
+  * > “Proposed start date is always hard. I always consider it a guesstimate. I’d wonder if I put a May date, but it's approved April, is it a problem to get started in April?”
   * > “Start date also concerns me. I  can see it happening more frequently than not that the start date is Monday, May 10 [next Monday]. They have tomorrow to work on it.
-* **Will this be covered by FFA* stumped people:
+
+* **Will this be covered by FFA** stumped people:
   * > “I would put a little more description on “will this be covered by FFA”... a little more definition there. Could be confusing. We’re > giving federal funding to the partner no matter what, so what makes this different?” 
   * > “Don’t know what Federal Financial Assistance means. Don’t know how I'd answer that question. I’d have to ask someone.”
+
 * Answering **Advanced allowed?** may be better left to grants management specialists:
-  * > “The advance allowed question, that’s assuming the person doing this knows what they’re doing. I almost want to keep that out of there  > unless there’s been a conversation with the G&A specialist to do that.” 
+  * > “The advance allowed question, that’s assuming the person doing this knows what they’re doing. I almost want to keep that out of there  unless there’s been a conversation with the G&A specialist to do that.” 
 
 On the partnership details page
 * **New cooperator** is not clear whether it’s new to the PM, the forest, or to USFS altogether. One PM explained why they wouldn’t be able to know the answer. 
-  * > “Is this a new coopertor, I would know to say “no” but if someone else on a different forest was going to start working with them, how 
-> much do they need to know about MY work with them. You should be able to say “I think it's a new cooperator…?”
+  * > “Is this a new cooperator, I would know to say “no” but if someone else on a different forest was going to start working with them, how much do they need to know about MY work with them. You should be able to say “I think it's a new cooperator…?”
+
 * **DUNS #** might throw people off initially, but they’ll probably take to it quickly:
-  * > “I think finding a DUNS # could be a new concept to some folks, but if there was a help guide or question mark that someone could click > on to find DUNS #, or telling them to get it from the cooperator would be helpful.”
+  * > “I think finding a DUNS # could be a new concept to some folks, but if there was a help guide or question mark that someone could click on to find DUNS #, or telling them to get it from the cooperator would be helpful.”
 
 On the Agreement team page:
 * People don’t always know the **grants management specialist** when they’re creating a proposal, but they said that it’s generally not an issue. 
   * > “You might not know the Grants Management Specialist when you start working on it.” - Warbler
-  * > "Budget approver, I think I know who I would put, but GMS I don't always know. So maybe that would be part of emailing the person I 
-> typically work with. In some cases I don't know who’s going to be assigned, so I can’t always answer that myself. GMS, I feel like it's 
-> often multiple people. Esp. if there are trainees. Same w/ budget, We had this bunch of GAOA projects where there was a budget person and 
-> multiple backups.“ - Sparrow
+
+  * > "Budget approver, I think I know who I would put, but GMS I don't always know. So maybe that would be part of emailing the person I typically work with. In some cases I don't know who’s going to be assigned, so I can’t always answer that myself. GMS, I feel like it's often multiple people. Esp. if there are trainees. Same w/ budget, We had this bunch of GAOA projects where there was a budget person and 
+multiple backups.“ - Sparrow
+
 * People generally know a budget _contact_, but they aren’t always clear who the **budget approver** for a given proposal is. 
   * > “BA approver would be helpful with a gray explanation text - budget person on the unit that the agreement is with, vs who the funds come 
-> from. That would be helpful because the person making this choice would be able to answer that based on that direction.”
+from. That would be helpful because the person making this choice would be able to answer that based on that direction.”
 
 On the commitments page: 
 * Being asked to manually enter **Budget object code** and **Budget org code** may confuse most people: 
   * > “It’s not used outside of budget. Most program managers have no idea what that means…” - Chickadee
-  * > “Budget object code never makes sense to me so I always have to phone a friend… Budget org code is also confusing. I never know what to 
-> put.” - Sparrow
+  * > “Budget object code never makes sense to me so I always have to phone a friend… Budget org code is also confusing. I never know what to put.” - Sparrow
 * Being asked to manually enter **Fiscal year** and **budget fiscal year** probably will too:
-  * >  “...that would be confusing to people who aren’t heavy  into budget. If you could populate all of that from the workplan and just have > budget org code and job code, the rest is superfluous from this end.” - Chickadee
+  * >  “...that would be confusing to people who aren’t heavy  into budget. If you could populate all of that from the workplan and just have budget org code and job code, the rest is superfluous from this end.” - Chickadee
 
 #### How do Program Managers feel about entering commitment data at the time they're creating a proposal? 
 Generally fine. We asked folks if they’d feel comfortable submitting the information to budget and the answer was yes. However, there was some information on the commitments page that a few folks felt should be auto populated from workplan; otherwise they’d need help to fill it in with confidence. 
@@ -136,7 +138,7 @@ Yes! A few people commented that they’d need data from workplan to be able to 
 One person suggested that the amount, BLI, fiscal year and budget fiscal year would be particularly helpful to have workplan auto populate. 
 > Q: Is there info from workplan you need to request a commitment? 
 > A: Only the amount and the BLI. I typically know those already, but I confirm that they match [workplan] before I put them in NRM.“
-> - Sparrow
+- Sparrow
 
 #### What are people’s needs around saving their progress? Where and how would it be intuitive for them to do this? 
 Most people correctly assumed that their information would be saved as they went and also appreciated the ability to save at each step. 
@@ -177,7 +179,7 @@ One person felt that our new proposal creation form might reduce their need to �
 
 While participants were generally enthusiastic about the idea for early collaboration with GMS, one person raised a concern that it might create an unnecessary stumbling block or delay for very experienced PMs who don’t need support from GMS in identifying the right type of instrument; they also thought that having a GMS assigned early on might not be feasible in practice, given the frequency of staffing changes. 
 
-#### Proposal Creation | Recommendations
+### Proposal Creation | Recommendations
 **General to proposal creation process**
  - Provide a way for people to link proposals and agreements to related documents or pdfs. 
  - Make workplan linkage a first step in proposal creation.
