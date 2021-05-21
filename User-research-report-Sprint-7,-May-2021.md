@@ -303,18 +303,20 @@ H3: **We believe** that involving grants management specialists earlier in the p
 | Need statement  | Tested | Met |
 | ------------- | ------------- | ------------- |
 | As a G&A user, I need to see at a glance whether a proposal, grant, or agreement that I’m assigned to requires action by me or by someone else so that I can either complete the action or raise it to someone else’s attention  | :heavy_check_mark: | :heavy_check_mark: |
-| As a G&A user, I need to see at a glance, which of my grants or agreements are nearing a milestone so that I can ensure reports, invoices, and closeouts are handled on time.  | Content Cell  | Content Cell  | 
-| Statement | Content Cell  | Content Cell  | 
-| Statement | Content Cell  | Content Cell  | 
-| Statement | Content Cell  | Content Cell  | 
-| Statement | Content Cell  | Content Cell  | 
-| Statement | Content Cell  | Content Cell  | 
-| Statement | Content Cell  | Content Cell  | 
-| Statement | Content Cell  | Content Cell  | 
-| Statement | Content Cell  | Content Cell  | 
-| Statement | Content Cell  | Content Cell  | 
-| Statement | Content Cell  | Content Cell  | 
-| Statement | Content Cell  | Content Cell  | 
+| As a G&A user, I need to see at a glance, which of my grants or agreements are nearing a milestone so that I can ensure reports, invoices, and closeouts are handled on time.  | :heavy_check_mark: | :heavy_check_mark: |
+| As a G&A user, I need to be able to easily review and approve final invoices and reports in order to ensure a timely closeout process. | **X**  | **--** | 
+| As a Program Manager / Budget Approver / Grant Technician / Grants Specialist, I need direct paths to complete actions specific to my role on a particular proposal, grant, or agreement when my action is required to move it forward. | :heavy_check_mark: | :heavy_check_mark: |
+| As a G&A user, I need to be able to see proposals, grants, and agreements that I’m not assigned to but that I’m interested in so that I can cover for my colleagues when they’re gone, and make sure things don’t fall through the cracks. | :heavy_check_mark:  | **X**  | 
+| As a G&A user, I need to be able to assign a G&A user as needed (e.g. when I’m on leave or on assignment) so that I can ensure my work is covered (e.g. invoices and budgets are approved) while I am out. | :heavy_check_mark:  | **X**  | 
+| As a G&A user, I need to be able to see a proposal, grant, or agreement’s status, or where it’s at in the process, so that I can decide whether and how to act. | :heavy_check_mark: | :heavy_check_mark: |
+| As a G&A user, I need to see proposals, grants, and agreements that are created by me so that I can focus my attention and make sure they move forward. | **X**  | **--**  | 
+| As a G&A user, I need to see grants, and agreements that I’m assigned to so that I can focus my attention and make sure they move forward. | :heavy_check_mark: | :heavy_check_mark: |
+| As a G&A user, I need to be able to distinguish at a glance items that are due soon from those that are overdue so that I can be sure I address what’s most urgent first. | **X**  | **--**  |  
+| As a G&A user, I need to be able to filter so that I can see proposals and agreements by various states of pending in a single view. | :heavy_check_mark: | :heavy_check_mark: |
+| As a Program Manager / Budget Approver / Grant Technician / Grants Specialist, I need tasks specific to my role on a particular proposal or agreement to be written in language that I understand. | :heavy_check_mark:  | **?**  | 
+| As a G&A user, I need to be able to indicate which proposals, grants, and agreements that I’m not assigned to that I’d like to be notified about so that I can cover for my colleagues when they’re gone, and make sure things don’t fall through the cracks. | :heavy_check_mark:  | **X**  | 
+| As a G&A user, I need to be able to modify my selections re: proposals, grants, and agreements that I’m not assigned to but that I’d like to be notified about so that I can remove them from my list when they’re no longer relevant to me. | :heavy_check_mark:  | **X**  | 
+| As a G&A user, I need the information on my region, unit, and forest that’s embedded in agreement numbers to be scannable so that I can quickly find what I need. | **X**  | **--**  | 
 
 
 
