@@ -140,8 +140,7 @@ Yes! A few people commented that they’d need data from workplan to be able to 
 One person suggested that the amount, BLI, fiscal year and budget fiscal year would be particularly helpful to have workplan auto populate. 
 > Q: Is there info from workplan you need to request a commitment? 
 
-> A: Only the amount and the BLI. I typically know those already, but I confirm that they match [workplan] before I put them in NRM.“
-> - Sparrow
+> A: Only the amount and the BLI. I typically know those already, but I confirm that they match [workplan] before I put them in NRM.“ - Sparrow
 
 #### What are people’s needs around saving their progress? Where and how would it be intuitive for them to do this? 
 Most people correctly assumed that their information would be saved as they went and also appreciated the ability to save at each step. 
