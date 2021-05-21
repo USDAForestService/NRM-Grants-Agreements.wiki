@@ -221,7 +221,7 @@ While participants were generally enthusiastic about the idea for early collabor
 
 Yes! While a few folks were a bit disoriented upon arriving at the dashboard, which looks significantly different than the current system, they quickly recovered and correctly interpreted what the page was for. In [appendix b](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#appendix-b-program-manager-dashboard-needs-statements), we list Program Manager needs identified in the last round of research that are now met in the new design. 
 
-**What people loved**
+##### What people loved
 People loved being able to see so much information about their agreements at a glance. In particular, people were excited to see a proposal or agreement’s status, where something was in the approval process, and which steps were done vs. in progress. People also liked the addition of information on the agreement amount, remaining funds, and when an agreement would expire.  
 
 > “If it was in NRM like this, that would be very helpful. When someone comes in the first thing they’re trying to figure out is what’s going on with all these agreements. To see that would be very helpful…coming from the perspective of someone who hasn’t done this… someone can just log in and see statuses, I think that's a good change.” - Goldfinch
