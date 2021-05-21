@@ -1,4 +1,4 @@
-# User research topline
+# User research report
 Sprint 7, May 2021
 
 ## Executive summary
@@ -44,7 +44,7 @@ Here are the research questions we sought to answer and what we learned:
 Participants' reactions to the [progressive disclosure](https://www.interaction-design.org/literature/topics/progressive-disclosure#:~:text=Progressive%20disclosure%20is%20an%20interaction,overwhelmed%20by%20what%20they%20encounter.) approach were generally positive! Several folks commented that the approach would be helpful for new PMs in particular. 
 > “This seems a lot easier than the NRM process I just went through, so that’s great.”
 
-> “For now it wouldn’t change anything, but if I were starting out it would be so much easier to understand. If you don’t have a user guide in > front of you right now it’s so easy to mess up.”
+> “For now it wouldn’t change anything, but if I were starting out it would be so much easier to understand. If you don’t have a user guide in front of you right now it’s so easy to mess up.”
 
 > “Yes, and it’s asking the same questions as NRM but easier to use so folks should be prepared.”
 
@@ -89,8 +89,8 @@ Yes! There were a few questions that stood out as confusing or difficult for par
 
 On the overview page:
 * **Project description** could be more structured:
-  * > “I wonder about project description: I would have a Q for GMS about what needs to go in there. It seems too open ended. I would want to > know how much I need to stick to particular set of language vs. off the top of my head “here’s what I think it will do”
-  * > “Questions like this - the quality of the response are based on the experience of the person entering the information. If they work with > agreement instruments frequently or have relationships, they’ll have info to get the ball rolling but if they’re new or do it infrequently, ?> I’m not sure you would get the information necessary to start the process.”
+  * > “I wonder about project description: I would have a Q for GMS about what needs to go in there. It seems too open ended. I would want to know how much I need to stick to particular set of language vs. off the top of my head “here’s what I think it will do”
+  * > “Questions like this - the quality of the response are based on the experience of the person entering the information. If they work with agreement instruments frequently or have relationships, they’ll have info to get the ball rolling but if they’re new or do it infrequently, ? I’m not sure you would get the information necessary to start the process.”
 
 * **Proposed start date** tripped people up:
   * > “Proposed start date of agreement? Sometimes that is hard to switch in my mind.”
@@ -137,8 +137,9 @@ Yes! A few people commented that they’d need data from workplan to be able to 
 
 One person suggested that the amount, BLI, fiscal year and budget fiscal year would be particularly helpful to have workplan auto populate. 
 > Q: Is there info from workplan you need to request a commitment? 
+
 > A: Only the amount and the BLI. I typically know those already, but I confirm that they match [workplan] before I put them in NRM.“
-- Sparrow
+> - Sparrow
 
 #### What are people’s needs around saving their progress? Where and how would it be intuitive for them to do this? 
 Most people correctly assumed that their information would be saved as they went and also appreciated the ability to save at each step. 
