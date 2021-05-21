@@ -291,11 +291,11 @@ People also questioned who was on the “team”in this context.
 ***
 
 ### Appendix: Design Hypotheses
-**H1:**** We believe** that an easy to use interface for creating new proposals electronically will reduce data entry errors and make it easier for Program Managers to submit complete, accurate, valid information needed to execute a new agreement. **We’ll know we’re right when** we observe usability test participants complete their tasks without errors.
+**H1:** **We believe** that an easy to use interface for creating new proposals electronically will reduce data entry errors and make it easier for Program Managers to submit complete, accurate, valid information needed to execute a new agreement. **We’ll know we’re right when** we observe usability test participants complete their tasks without errors.
 
-H2: **We believe **that giving people an individualized view into grants and agreements that are relevant to them will make it easier and faster for them to address issues that are waiting on their action. **We’ll know we’re right when** participants in usability tests (1) are able to get to their next tasks directly without pogo sticking between different pages and/or views and (2) can accurately describe the things that need their attention, what kind of attention is needed and can quickly and correctly identify their next step in performing the needed action. 
+**H2:** **We believe **that giving people an individualized view into grants and agreements that are relevant to them will make it easier and faster for them to address issues that are waiting on their action. **We’ll know we’re right when** participants in usability tests (1) are able to get to their next tasks directly without pogo sticking between different pages and/or views and (2) can accurately describe the things that need their attention, what kind of attention is needed and can quickly and correctly identify their next step in performing the needed action. 
 
-H3: **We believe** that involving grants management specialists earlier in the proposal approval process will help prevent inappropriately scoped projects and speed time to award. **We’ll know we’re right when** usability test participants react positively to the proposed change. 
+**H3:** **We believe** that involving grants management specialists earlier in the proposal approval process will help prevent inappropriately scoped projects and speed time to award. **We’ll know we’re right when** usability test participants react positively to the proposed change. 
 
 ***
 
