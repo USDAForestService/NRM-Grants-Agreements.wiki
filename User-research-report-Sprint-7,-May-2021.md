@@ -98,7 +98,7 @@ On the overview page:
   * > “Start date also concerns me. I  can see it happening more frequently than not that the start date is Monday, May 10 [next Monday]. They have tomorrow to work on it.
 
 * **Will this be covered by FFA** stumped people:
-  * > “I would put a little more description on “will this be covered by FFA”... a little more definition there. Could be confusing. We’re > giving federal funding to the partner no matter what, so what makes this different?” 
+  * > “I would put a little more description on “will this be covered by FFA”... a little more definition there. Could be confusing. We’re giving federal funding to the partner no matter what, so what makes this different?” 
   * > “Don’t know what Federal Financial Assistance means. Don’t know how I'd answer that question. I’d have to ask someone.”
 
 * Answering **Advanced allowed?** may be better left to grants management specialists:
