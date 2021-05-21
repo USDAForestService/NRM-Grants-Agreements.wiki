@@ -1,6 +1,17 @@
 # User research report
 Sprint 7, May 2021
 
+## Table of contents
+- [Executive Summary](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#executive-summary)
+- [New user needs statements](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#new-user-needs-statements)
+- [Research questions and insights](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#research-questions-and-insights)
+  - [Electronic proposal creation insights](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#electronic-proposal-creation)
+  - [Proposal creation recommendations](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#proposal-creation--recommendations)
+  - [Dashboard insights](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#dashboard)
+  - [Dashboard recommendations](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#dashboard--recommendations)
+- [Appendix: Design Hypotheses](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#appendix-design-hypotheses)
+- [Appendix B: Program Manager dashboard needs statements](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#appendix-b-program-manager-dashboard-needs-statements)
+
 ## Executive summary
 
 We conducted research to explore these [design hypotheses](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021#appendix-design-hypotheses) around the concept of **electronic proposal creation** and **personalized dashboards** for NRM G&A users. To explore these hypotheses, we created [these mock ups](https://gsa.invisionapp.com/console/share/9610WO0NRF7V/619008505) that focus on a refined dashboard concept, based on learnings from sprint Hen of Woods research, and an electronic proposal creation process. We observed 6 program managers using these mocks to complete tasks and we asked them open-ended questions to learn how they’d feel about more collaboration with Grants Management Specialists early in the proposal phase.
