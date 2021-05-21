@@ -122,7 +122,7 @@ multiple backups.“ - Sparrow
 
 * People generally know a budget _contact_, but they aren’t always clear who the **budget approver** for a given proposal is. 
   * > “BA approver would be helpful with a gray explanation text - budget person on the unit that the agreement is with, vs who the funds come 
-from. That would be helpful because the person making this choice would be able to answer that based on that direction.”
+from. That would be helpful because the person making this choice would be able to answer that based on that direction.” - Loon
 
 ###### On the commitments page: 
 * Being asked to manually enter **Budget object code** and **Budget org code** may confuse most people: 
