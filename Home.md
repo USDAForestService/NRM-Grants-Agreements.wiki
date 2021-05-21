@@ -3,7 +3,7 @@
 This repo contains documentation describing our collaboration with the United States Forest Service (USFS) focused on their Grants & Agreements (G&A) program. The wiki is designed to help the project team keep track of the overall project goals, progress to date, and learnings as we work. It is also intended to be a project landing page where stakeholders can access important and up-to-date project information.
 
 * **Sponsors** and **product managers** might want to check out the [project background](https://github.com/18F/NRM-Grants-Agreements/wiki#background), [product vision](https://github.com/18F/NRM-Grants-Agreements/wiki#product-vision) and [product roadmap](https://github.com/18F/NRM-Grants-Agreements/wiki/Product-roadmap).
-* **Designers** might want to check out the [journey map](https://github.com/18F/NRM-Grants-Agreements/wiki/User-journey) and latest [user research topline](https://github.com/18F/NRM-Grants-Agreements/wiki/User-research-topline-----Sprint-3,-March-2021). 
+* **Designers** might want to check out the [journey map](https://github.com/18F/NRM-Grants-Agreements/wiki/User-journey) and latest [user research report](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021). 
 
 # Background 
 
