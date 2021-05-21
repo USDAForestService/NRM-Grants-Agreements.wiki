@@ -38,6 +38,8 @@ Here are the new user needs statements that we identified in rough priority orde
 ## Research questions and insights
 Here are the research questions we sought to answer and what we learned:
 
+***
+
 ### Electronic proposal creation
 #### How do Program Managers feel about the progressive disclosure approach to entering proposal data? 
 
@@ -87,7 +89,7 @@ When it came to requesting commitments, one person said they’d need the abilit
 ##### Is there any information we’re asking program managers for that they won’t know at the time of proposal creation?
 Yes! There were a few questions that stood out as confusing or difficult for participants to answer at the time they’re creating a new proposal.
 
-On the overview page:
+###### On the overview page:
 * **Project description** could be more structured:
   * > “I wonder about project description: I would have a Q for GMS about what needs to go in there. It seems too open ended. I would want to know how much I need to stick to particular set of language vs. off the top of my head “here’s what I think it will do”
   * > “Questions like this - the quality of the response are based on the experience of the person entering the information. If they work with agreement instruments frequently or have relationships, they’ll have info to get the ball rolling but if they’re new or do it infrequently, ? I’m not sure you would get the information necessary to start the process.”
@@ -104,14 +106,14 @@ On the overview page:
 * Answering **Advanced allowed?** may be better left to grants management specialists:
   * > “The advance allowed question, that’s assuming the person doing this knows what they’re doing. I almost want to keep that out of there  unless there’s been a conversation with the G&A specialist to do that.” 
 
-On the partnership details page
+###### On the partnership details page
 * **New cooperator** is not clear whether it’s new to the PM, the forest, or to USFS altogether. One PM explained why they wouldn’t be able to know the answer. 
   * > “Is this a new cooperator, I would know to say “no” but if someone else on a different forest was going to start working with them, how much do they need to know about MY work with them. You should be able to say “I think it's a new cooperator…?”
 
 * **DUNS #** might throw people off initially, but they’ll probably take to it quickly:
   * > “I think finding a DUNS # could be a new concept to some folks, but if there was a help guide or question mark that someone could click on to find DUNS #, or telling them to get it from the cooperator would be helpful.”
 
-On the Agreement team page:
+###### On the Agreement team page:
 * People don’t always know the **grants management specialist** when they’re creating a proposal, but they said that it’s generally not an issue. 
   * > “You might not know the Grants Management Specialist when you start working on it.” - Warbler
 
@@ -122,7 +124,7 @@ multiple backups.“ - Sparrow
   * > “BA approver would be helpful with a gray explanation text - budget person on the unit that the agreement is with, vs who the funds come 
 from. That would be helpful because the person making this choice would be able to answer that based on that direction.”
 
-On the commitments page: 
+###### On the commitments page: 
 * Being asked to manually enter **Budget object code** and **Budget org code** may confuse most people: 
   * > “It’s not used outside of budget. Most program managers have no idea what that means…” - Chickadee
   * > “Budget object code never makes sense to me so I always have to phone a friend… Budget org code is also confusing. I never know what to put.” - Sparrow
@@ -213,7 +215,106 @@ While participants were generally enthusiastic about the idea for early collabor
 **Speculative features**
  - When someone submits a scope of work it is sent to a GMS to advise on agreement type and also automatically creates an Outlook meeting for the PM and GMS to discuss.
 
+***
 
+### Dashboard
+#### Do our refinements to the dashboard better support users’ ability to focus and act on information that is relevant to them?
+
+Yes! While a few folks were a bit disoriented upon arriving at the dashboard, which looks significantly different than the current system, they quickly recovered and correctly interpreted what the page was for. In appendix b, we list Program Manager needs identified in the last round of research that are now met in the new design. 
+
+**What people loved**
+People loved being able to see so much information about their agreements at a glance. In particular, people were excited to see a proposal or agreement’s status, where something was in the approval process, and which steps were done vs. in progress. People also liked the addition of information on the agreement amount, remaining funds, and when an agreement would expire.  
+
+> “If it was in NRM like this, that would be very helpful. When someone comes in the first thing they’re trying to figure out is what’s going on with all these agreements. To see that would be very helpful…coming from the perspective of someone who hasn’t done this… someone can just log in and see statuses, I think that's a good change.” - Goldfinch
+
+> “I really like that it shows remaining funds there. That makes it so nice and easy not to have to go in and search and the start and end date. That's another thing I'm often checking--what's the exact end date.” - Sparrow
+
+###### Filters
+People liked the filters on the dashboard, but there’s room for improvement. The ability to filter by status was particularly exciting to some. A few people suggested that a filter for whether an agreement had an alert would be helpful. The way we labeled our start and end date filters wasn’t clear. 
+
+> “Start of the agreement or the actual work? Probably the agreement is what I would want. Sometimes we do an agreement but don’t start work, but we keep track of that...  I don’t really understand the ‘start between.’” - Warbler
+
+> “This is a lot more familiar way to filter. The way you filter in NRM is counterintuitive.” - Loon
+
+###### Alerts
+The alert icon was easily recognizable to folks as something they’d want to act on. People loved being able to see alerts on invoices are due and commented that reports due is also something they’d expect to see. Several people felt that the alert on whether the funds were low would be helpful, but we learned that whether a “low funds” alert was warranted depends on a few factors including the expected burn rate. 
+
+> “When does low funds trigger?  Might need to be a customizable trigger because it depends on what is being spent and how fast. My two employees' invoices are between 2-3k/month. Because a mod takes awhile to get through, I’d want to know at least 3 months ahead of time. 2 months at 3k, the trigger would be at 6k. Maybe that can be set by the user. “ - Loon
+
+Several people also commented that the “create proposal” button was clear and well placed. 
+
+> “I like the create proposal button, that's easy to see and find. That's great.” - Sparrow
+
+##### What was missing
+Folks wanted to be able to see a link to the official copy of the agreement that was sent to the partner from their dashboard as well as a way to attach reports. 
+
+One person wondered how they could “pay” an invoice from the dashboard. While our mocks included alerts for “needs invoice review” that are intended to take folks to where they would review and accept invoices,  the word “review” did not resonate--renaming this alert to “pay invoice” may bring it more in line with how PMs think of their work. 
+
+##### What was confusing
+There were some things we included on the dashboard that did not make sense to people. “Manage team” was poorly understood and “Watch” was a complete miss. 
+
+###### Watching
+“Watching” initially stumped most of our participants when we asked them what they thought it was for. Eventually half of the folks we asked correctly described that the “watch” feature was a way they could hide or bring records to the forefront of their attention: 
+
+> Watching - not sure what that is. Maybe if you set it to not watching, it’s going along and you don’t need to have it at forefront of dashboard but if you set it to watching, the ones will show up at the top” - Loon
+
+> What’s the watching drop down? I don’t know? Something you’re following, you could deselect and not follow but be able to search for. - Cardinal
+
+> “maybe that makes them go away, and that would be something I would not be watching. - Sparrow
+
+One participant described wanting to be able to do what we’d intended the “watch” feature to provide, but they did not make the connection between their desire and the “watch” feature on the page. The word watch is clearly not communicating what we want it to; our Goldfinch participant described it as “ominous,” adding, “who’s watching what?.”
+
+###### Manage Team
+Similarly, the term “manage” in the “manage team” menu did not resonate with the program managers we talked to. Several described that they personally don’t feel that it was their role to “manage” a team or “assign” tasks or team members, but rather they’d appreciate an ability to alert people and let them know when there’s something for them to do or pay attention to. 
+
+> "It looks like its’ from the group lead assigning. I’m more of the customer. I don’t manage the team, I’m sort of part of that team but not really.” - Chickadee
+
+> “I see there’s a manage team button. Maybe the way someone else on the forest could add me, and that would be really nice... What does “assign tasks” mean? … I don’t know, as a PM I don't assign too many tasks. I'm not sure. I work with someone who’s a backup on agreements, and this would be a way to say “take a look at this while I’m gone”  - Sparrow 
+
+> “I’m part of a directorate of other PMs who manage agreements on behalf of my region or forests. [to be able to] access who is on tap for what, from a management perspective that would be helpful but also backfilling, transition management. Anything that can help memorialize and leave breadcrumbs would be helpful.” - Cardinal
+
+People also questioned who was on the “team”in this context.
+> “I would question, what is the team? Assign tasks to others? Manage team, view team? Are you referring to the cooperator or who is the team? Lots of times it is just one person’s agreement.” - Warbler
+
+> “I’m not sure if that refers to the team that is the managers of this agreement or the team / contractor.” - Loon
+
+### Dashboard | Recommendations
+- Refine “manage team” assignment feature and copy;  explore alternatives to “manage” and “assign” language
+- Provide help desk that explains who is on the “team”
+- Better explain start and end date filters
+- Explore letting people filter by alert
+- Come up for a different way to label and represent “watching” functionality
+- Change invoice alert language to “pay” 
+- Explore customization around alert parameters
+
+
+***
+
+### Appendix: Design Hypotheses
+**H1:**** We believe** that an easy to use interface for creating new proposals electronically will reduce data entry errors and make it easier for Program Managers to submit complete, accurate, valid information needed to execute a new agreement. **We’ll know we’re right when** we observe usability test participants complete their tasks without errors.
+
+H2: **We believe **that giving people an individualized view into grants and agreements that are relevant to them will make it easier and faster for them to address issues that are waiting on their action. **We’ll know we’re right when** participants in usability tests (1) are able to get to their next tasks directly without pogo sticking between different pages and/or views and (2) can accurately describe the things that need their attention, what kind of attention is needed and can quickly and correctly identify their next step in performing the needed action. 
+
+H3: **We believe** that involving grants management specialists earlier in the proposal approval process will help prevent inappropriately scoped projects and speed time to award. **We’ll know we’re right when** usability test participants react positively to the proposed change. 
+
+***
+
+### Appendix B: Program Manager dashboard needs statements
+| Need statement  | Tested | Met |
+| ------------- | ------------- | ------------- |
+| As a G&A user, I need to see at a glance whether a proposal, grant, or agreement that I’m assigned to requires action by me or by someone else so that I can either complete the action or raise it to someone else’s attention  | :heavy_check_mark: | :heavy_check_mark: |
+| As a G&A user, I need to see at a glance, which of my grants or agreements are nearing a milestone so that I can ensure reports, invoices, and closeouts are handled on time.  | Content Cell  | Content Cell  | 
+| Statement | Content Cell  | Content Cell  | 
+| Statement | Content Cell  | Content Cell  | 
+| Statement | Content Cell  | Content Cell  | 
+| Statement | Content Cell  | Content Cell  | 
+| Statement | Content Cell  | Content Cell  | 
+| Statement | Content Cell  | Content Cell  | 
+| Statement | Content Cell  | Content Cell  | 
+| Statement | Content Cell  | Content Cell  | 
+| Statement | Content Cell  | Content Cell  | 
+| Statement | Content Cell  | Content Cell  | 
+| Statement | Content Cell  | Content Cell  | 
 
 
 
