@@ -123,7 +123,7 @@ Yes! There were a few questions that stood out as confusing or difficult for par
   * > “Is this a new cooperator, I would know to say “no” but if someone else on a different forest was going to start working with them, how much do they need to know about MY work with them. You should be able to say “I think it's a new cooperator…?” - Sparrow
 
 * **DUNS #** might throw people off initially, but they’ll probably take to it quickly:
-  * > “I think finding a DUNS # could be a new concept to some folks, but if there was a help guide or question mark that someone could click on to find DUNS #, or telling them to get it from the cooperator would be helpful.”
+  * > “I think finding a DUNS # could be a new concept to some folks, but if there was a help guide or question mark that someone could click on to find DUNS #, or telling them to get it from the cooperator would be helpful.” - Cardinal
 
 ###### On the Agreement team page:
 * People don’t always know the **grants management specialist** when they’re creating a proposal, but they said that it’s generally not an issue. 
