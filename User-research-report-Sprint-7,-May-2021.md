@@ -45,6 +45,7 @@ Here are the new user needs statements that we identified in rough priority orde
 * As a user, I’d like to be able to tailor the parameters that will trigger alerts so that I can be sure I’ll be alerted in time to do what I’m responsible for. 
 * As a user, I want to be able to filter my list of agreements by what has an alert, so that I can easily see the records that need the most urgent attention.
 * As a Program Manager, I’d like a direct path from creating a new proposal to filling out the appropriate instrument online so that I can feel confident I’m using the correct instrument and avoid duplicate data entry down the road. 
+* As a G&A user, I’d like a direct path from my dashboard to a proposal, grant, or agreement’s linked documents (financial plan, SOW), so that I can find the information I need quickly. 
 
 ## Research questions and insights
 Here are the research questions we sought to answer and what we learned:
@@ -55,15 +56,15 @@ Here are the research questions we sought to answer and what we learned:
 #### How do Program Managers feel about the progressive disclosure approach to entering proposal data? 
 
 Participants' reactions to the [progressive disclosure](https://www.interaction-design.org/literature/topics/progressive-disclosure#:~:text=Progressive%20disclosure%20is%20an%20interaction,overwhelmed%20by%20what%20they%20encounter.) approach were generally positive! Several folks commented that the approach would be helpful for new PMs in particular. 
-> “This seems a lot easier than the NRM process I just went through, so that’s great.”
+> “This seems a lot easier than the NRM process I just went through, so that’s great.” - Sparrow
 
-> “For now it wouldn’t change anything, but if I were starting out it would be so much easier to understand. If you don’t have a user guide in front of you right now it’s so easy to mess up.”
+> “For now it wouldn’t change anything, but if I were starting out it would be so much easier to understand. If you don’t have a user guide in front of you right now it’s so easy to mess up.” - Chickadee
 
-> “Yes, and it’s asking the same questions as NRM but easier to use so folks should be prepared.”
+> “Yes, and it’s asking the same questions as NRM but easier to use so folks should be prepared.” - Cardinal
 
-> “I’m so excited, it’s so intuitive if it could be like this.”
+> “I’m so excited, it’s so intuitive if it could be like this.” - Warbler
 
-> “The biggest advantage I see is that it’s a lot more intuitive than the current process.”
+> “The biggest advantage I see is that it’s a lot more intuitive than the current process.” - Goldfinch
 
 #### Do we have the minimum fields for creating new proposals right? 
 For the most part, yes, but there are a few things that participants felt were out of place or missing.
@@ -82,13 +83,13 @@ A linkage to workplan early on in the process provides additional information th
 
 Participant comments upon seeing workplan ID alongside adding commitments:
 
-> “I like seeing the workplan link here. Also might be nice to have it on the overview page” 
+> “I like seeing the workplan link here. Also might be nice to have it on the overview page” - Warbler
 
-> “This would be more useful earlier on. A lot of that information would fill in.“ 
+> “This would be more useful earlier on. A lot of that information would fill in.“ - Chickadee
 
 Other information that appeared out of place to participants was the partner/cooperator name and the total amount of funds being requested—people expected these details to be part of the first step in proposal creation. 
 
-> “I don’t think I’m seeing the cooperator. That’s always where I start. I'd expect that to be right up here by the title.“
+> “I don’t think I’m seeing the cooperator. That’s always where I start. I'd expect that to be right up here by the title.“ - Sparrow
 
 ##### What information or form fields are missing?
 Several people commented that it's important to be able to point reviewers to or revisit draft SOWs and financial plans as a part of submitting a draft proposal and felt that an attachment capability was missing from our mocks. 
@@ -102,24 +103,24 @@ Yes! There were a few questions that stood out as confusing or difficult for par
 
 ###### On the overview page:
 * **Project description** could be more structured:
-  * > “I wonder about project description: I would have a Q for GMS about what needs to go in there. It seems too open ended. I would want to know how much I need to stick to particular set of language vs. off the top of my head “here’s what I think it will do”
-  * > “Questions like this - the quality of the response are based on the experience of the person entering the information. If they work with agreement instruments frequently or have relationships, they’ll have info to get the ball rolling but if they’re new or do it infrequently, ? I’m not sure you would get the information necessary to start the process.”
+  * > “I wonder about project description: I would have a Q for GMS about what needs to go in there. It seems too open ended. I would want to know how much I need to stick to particular set of language vs. off the top of my head “here’s what I think it will do” - Sparrow
+  * > “Questions like this - the quality of the response are based on the experience of the person entering the information. If they work with agreement instruments frequently or have relationships, they’ll have info to get the ball rolling but if they’re new or do it infrequently, ? I’m not sure you would get the information necessary to start the process.” - Cardinal
 
 * **Proposed start date** tripped people up:
-  * > “Proposed start date of agreement? Sometimes that is hard to switch in my mind.”
-  * > “Proposed start date is always hard. I always consider it a guesstimate. I’d wonder if I put a May date, but it's approved April, is it a problem to get started in April?”
-  * > “Start date also concerns me. I  can see it happening more frequently than not that the start date is Monday, May 10 [next Monday]. They have tomorrow to work on it.
+  * > “Proposed start date of agreement? Sometimes that is hard to switch in my mind.” - Warbler
+  * > “Proposed start date is always hard. I always consider it a guesstimate. I’d wonder if I put a May date, but it's approved April, is it a problem to get started in April?” - Sparrow
+  * > “Start date also concerns me. I  can see it happening more frequently than not that the start date is Monday, May 10 [next Monday]. They have tomorrow to work on it. - Cardinal
 
 * **Will this be covered by FFA** stumped people:
-  * > “I would put a little more description on “will this be covered by FFA”... a little more definition there. Could be confusing. We’re giving federal funding to the partner no matter what, so what makes this different?” 
-  * > “Don’t know what Federal Financial Assistance means. Don’t know how I'd answer that question. I’d have to ask someone.”
+  * > “I would put a little more description on “will this be covered by FFA”... a little more definition there. Could be confusing. We’re giving federal funding to the partner no matter what, so what makes this different?” - Goldfinch 
+  * > “Don’t know what Federal Financial Assistance means. Don’t know how I'd answer that question. I’d have to ask someone.” - Loon
 
 * Answering **Advanced allowed?** may be better left to grants management specialists:
-  * > “The advance allowed question, that’s assuming the person doing this knows what they’re doing. I almost want to keep that out of there  unless there’s been a conversation with the G&A specialist to do that.” 
+  * > “The advance allowed question, that’s assuming the person doing this knows what they’re doing. I almost want to keep that out of there  unless there’s been a conversation with the G&A specialist to do that.” - Goldfinch
 
 ###### On the partnership details page
 * **New cooperator** is not clear whether it’s new to the PM, the forest, or to USFS altogether. One PM explained why they wouldn’t be able to know the answer. 
-  * > “Is this a new cooperator, I would know to say “no” but if someone else on a different forest was going to start working with them, how much do they need to know about MY work with them. You should be able to say “I think it's a new cooperator…?”
+  * > “Is this a new cooperator, I would know to say “no” but if someone else on a different forest was going to start working with them, how much do they need to know about MY work with them. You should be able to say “I think it's a new cooperator…?” - Sparrow
 
 * **DUNS #** might throw people off initially, but they’ll probably take to it quickly:
   * > “I think finding a DUNS # could be a new concept to some folks, but if there was a help guide or question mark that someone could click on to find DUNS #, or telling them to get it from the cooperator would be helpful.”
