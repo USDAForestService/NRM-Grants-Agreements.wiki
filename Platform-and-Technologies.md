@@ -1,5 +1,3 @@
-# Platform and Technologies
-
 This page discusses the technology stack that we selected for the new Grants and Agreements application. The application is cloud-native, server-side rendered, and written in Python using the Django web application framework. 
 
 The Grants and Agreements application has some particular features that inform the decision making:
