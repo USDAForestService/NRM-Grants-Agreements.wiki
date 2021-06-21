@@ -2,11 +2,11 @@
 
 ## 18F team
 * **Christine Bath**, product design
-* **Carter Baxter**, consulting engineer
+* **Matt Cloyd**, consulting engineer
 * **Melissa Braxton**, UX, research, and design
 * **Mark Hopson**, acquisition specialist
 * **Neil Martinsen-Burrell**, consulting engineer
-* **Allison Norman**, product management
+* **Magdaline Derosena**, product management
 * **Rebecca Refoy**, account manager
 
 ## USFS team
