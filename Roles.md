@@ -13,6 +13,8 @@
 * **Jay Berg**, G&A Policy Analyst – Research, Product Owner
 * **Heather Busam**, Assistant Director, NRM
 * **Aaron Burk**, Project Manager, NRM
-* **Chris Coppenbarger**, Director Office of Grants & Agreements
+* **Chris Coppenbarger**, Director Office of Grants & Agreements, Product Manager
+* **Adam Shepherd, Solution Manager, Tech Lead
+* **Lorena Vasquez, Solution Manager, Tech Lead
 * **Lawrence Herbert**, Resource Information Manager, Operations
 * **Jamie Lentz**, G&A Specialist - Systems
