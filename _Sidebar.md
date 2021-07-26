@@ -7,6 +7,7 @@
 * [Architecture diagram](https://github.com/18F/NRM-Grants-Agreements/wiki/Module-1-data-flow-diagram)
 
 **How we work**
+* [Code of Conduct](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Code-of-conduct)
 * [Roles](https://github.com/18F/NRM-Grants-Agreements/wiki/Roles)
 * [Team practices](https://github.com/18F/NRM-Grants-Agreements/wiki/Team-practices)
 * [Platform and Technologies](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Platform-and-Technologies)
