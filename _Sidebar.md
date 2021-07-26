@@ -10,7 +10,7 @@
 * [Code of Conduct](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Code-of-conduct)
 * [Roles](https://github.com/18F/NRM-Grants-Agreements/wiki/Roles)
 * [Team practices](https://github.com/18F/NRM-Grants-Agreements/wiki/Team-practices)
-* [How work is accepted]
+* [How work is accepted](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/How-work-is-accepted)
 * [Platform and Technologies](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Platform-and-Technologies)
 
 **User research**
