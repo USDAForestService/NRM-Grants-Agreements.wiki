@@ -1,11 +1,16 @@
 # Team practices
 
-## Sprint planning
-* We use sprint planning to commit to a set of issues achievable within a sprint.
+## Sprint ceremonies
+* We work in two week sprints.
+* We use **sprint planning** to commit to a set of issues achievable within a sprint.
    * During sprint planning, we review the prioritized user stories, develop sprint goals, and pull achievable issues based on capacity into the upcoming sprint. 
    * We use Zehub sprints to manage sprints.
-* Team meets biweekly for backlog grooming in order to break down upcoming user stories into tasks based on upcoming sprint goals and milestones, and to revisit backlog issues to ensure they are still relevant. We groom with the Product Owner who helps determine priorities based on goals and upcoming milestones.
+* The product owner helps break down and groom stories and determine priorities. Team meets biweekly for **backlog grooming** in order to break down upcoming user stories into tasks based on upcoming sprint goals and milestones, and to revisit backlog issues to ensure they are still relevant. We groom with the Product Owner who helps determine priorities based on goals and upcoming milestones.
    * Ideally, issues that need to be created for an upcoming sprint should be determined during backlog grooming and created before sprint planning.
+* We work with the Product Owner to prioritize tasks related to 18F's transition off of the project (like coaching and training) and product work.  
+* In **sprint review**, we’ll show working software (when applicable) and discuss which planned stories were completed and not.
+* G&A, 18F, and CIO folks will participate in bi-weekly **retros** and **speedbacks** to reflect on and refine how we work together.
+
 
 
 ## Creating issues
