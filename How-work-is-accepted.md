@@ -16,10 +16,10 @@ The Product owner reviews and accepts design work throughout the project.  (Desi
 ## How technical work is reviewed and accepted
 The technical lead reviews and accepts technical work throughout the project. (Technical work includes things like code styling, testing, and documentation.) Tech lead reviews often take the form of code reviews on Github pull requests.
 
-### Technical QASP provisions
+### Examples of technical QASP provisions
 **Accepted Features:** Delivered code meets the acceptance criteria for each user story.\
 **Tested Code:** Minimum of 90% test coverage of all code. All areas of code are meaningfully tested.\
-**Properly Styled Code:**\
+**Properly Styled Code:** 0 linting errors and 0 warnings\
 **Deployed:** Successfully built and deployed into the staging environment with a single command\
 **Documentation:** All dependencies are listed and the licenses are documented. Major functionality is documented. Individual methods are documented using comments. System diagram is provided.
 
