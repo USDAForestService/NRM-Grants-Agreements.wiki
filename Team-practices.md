@@ -4,13 +4,25 @@
 * We work in two week sprints.
 * We use **sprint planning** to commit to a set of issues achievable within a sprint.
    * During sprint planning, we review the prioritized user stories, develop sprint goals, and pull achievable issues based on capacity into the upcoming sprint. 
-   * We use Zehub sprints to manage sprints.
+   * We use ZenHub sprints to manage sprints.
 * The product owner helps break down and groom stories and determine priorities. Team meets biweekly for **backlog grooming** in order to break down upcoming user stories into tasks based on upcoming sprint goals and milestones, and to revisit backlog issues to ensure they are still relevant. We groom with the Product Owner who helps determine priorities based on goals and upcoming milestones.
    * Ideally, issues that need to be created for an upcoming sprint should be determined during backlog grooming and created before sprint planning.
 * We work with the Product Owner to prioritize tasks related to 18F's transition off of the project (like coaching and training) and product work.  
 * In **sprint review**, we’ll show working software (when applicable) and discuss which planned stories were completed and not.
 * G&A, 18F, and CIO folks will participate in bi-weekly **retros** and **speedbacks** to reflect on and refine how we work together.
 
+
+## Making decisions
+
+- We use Architectural Decision Records (ADRs) to record decisions that have significant impact on the product architecture. ADRs help us have a clear decision-making process around these sorts of decisions, as well as a public project history.
+- **Summary:** Using ADRs to make proposals for significant decisions helps us:
+  - Socialize proposals publicly
+  - Makes the decision-making process more explicit
+  - Aligns with best practices identified by 18F and other organizations
+  - Uses the GitHub repository to keep decisions close to the code
+- [See ADR 0 for a detailed explanation of how our ADRs work.][adr0]
+
+[adr0]: https://github.com/USDAForestService/NRM-Grants-Agreements/blob/development/decisions/architecture/000-record-architecture-decisions-in-the-repository.md
 
 
 ## Creating issues
@@ -21,6 +33,7 @@
 * We **write action-oriented headers**, so that someone scanning the board can get a general understanding of the work that the card involves.
 * Write **behavior-driven stories**. Try to write stories in a  behavior driven way + with acceptance criteria when applicable (rather than as tasks). Good for us as we work. Also sets an example for our partners. 
 * Should be tied to relevant epics, and relevant labels should be applied. 
+
 
 ## Maintaining the board
 * We maintain an **open project board** of planned, in progress, and completed issues. 
