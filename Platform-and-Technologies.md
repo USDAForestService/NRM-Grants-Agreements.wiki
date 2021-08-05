@@ -6,6 +6,28 @@ At the direction of the Forest Service CIO, we are moving towards a stack that u
 
 TODO: Explain why client-side separation and Lambda were chosen / what the benefits are.
 
+### Supporting Languages, Platforms, and Tools
+
+At present, we're using the following languages, platforms, and tools to support our work. These may change, and our [ADRs](https://github.com/USDAForestService/NRM-Grants-Agreements/blob/development/decisions/architecture/) should be considered the primary trusted source of information on technologies.
+
+#### Languages
+
+- **TypeScript**: Having TypeScript on both the frontend and backend reduces context switching and may enable code reuse (e.g. interfaces / type definitions).
+
+#### Platforms
+
+- **Forest Service Jenkins**: The Forest Service Jenkins instance is used to build, test, and deploy software.
+- [transitioning off] **CircleCI**: Continuous Integration pipeline. We expect to be migrating our CircleCI pipeline to Jenkins once ADR 2 has been decided.
+- **Docker Compose**: Allows us to stand up isolated infrastructure on our local environments for development and local testing.
+
+#### Tools
+
+- **Prettier** (CI, local): Enforces code style
+- **OWASP** (CI): Checks for security vulnerabilities
+- **SonarQube** (CI): Checks code quality
+- [by default, ADR to come] **Jasmine** (CI, local): default test framework for Angular frontend
+- [by default, ADR to come] **Jasmine** (CI, local): test framework for NodeJS/Express, aligns with Angular frontend to reduce context switching
+
 ## Original Prototype
 
 The application is cloud-native, server-side rendered, and written in Python using the Django web application framework. 
