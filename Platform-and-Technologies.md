@@ -2,9 +2,13 @@ This page discusses the technology stack that we selected for the new Grants and
 
 ## Moving Toward
 
-At the direction of the Forest Service CIO, we are moving towards a stack that uses a client-side Angular application (TypeScript) and a backend Express application (NodeJS, Express, TypeScript) hosted on AWS Lambda.
+At the direction of the Forest Service CIO, we are transitioning to a stack that uses a client-side Angular application (TypeScript) and a backend Express application (NodeJS, Express, TypeScript) hosted on AWS Lambda.
 
-TODO: Explain why client-side separation and Lambda were chosen / what the benefits are.
+> At a high level Angular and Lambda were chosen because they align with the modernization long term vision of a streamlined tech stack. Those were chosen by the ADMO/EAD group because it aligns well with the current skill sets of the development teams and has widespread usage in both the private and public sector.
+>
+> They are part of the larger platform context that includes API driven development, capability for both UI and backend development using TypeScript, and for readily available resources.  The goal will be to create loosely coupled functions that will allow NRM to transition the UI and Oracle databases.
+>
+> [(Source)](https://gsa-tts.slack.com/archives/C01LDBVCF8A/p1628283834026600?thread_ts=1628266211.001500&cid=C01LDBVCF8A)
 
 ### Supporting Languages, Platforms, and Tools
 
