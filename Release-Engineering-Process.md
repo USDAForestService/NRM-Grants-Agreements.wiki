@@ -1,3 +1,9 @@
+# Release Engineering Process & Practices
+
+## Quality Assurance Surveillance Plan (QASP) and Implementation Details
+
+The following tables list QASP deliverables (from the RFQ Statement of Objectives) and other quality requirements. "Implementation" describes how this quality check will be implemented. "Implementation Status" details whether this check has yet been implemented in the CI/CD pipeline and elsewhere.
+
 **Deliverable 1**           | **Accepted Features**
 :----                       | :----
 Performance Standard(s)     | At the beginning of each sprint, the Product Owner and development team will collaborate to define a set of user stories to be completed during the sprint. Acceptance criteria for each story will also be defined. The development team will deliver code and functionality to satisfy these user stories.
@@ -36,7 +42,7 @@ Implementation Status       | **Not yet implemented.** Minimal implementation in
 
 **Deliverable 5**           | **Deployed**
 :----                       | :----
-Performance Standard(s)     | Code must successfully **be** built and deployed into the staging environment.
+Performance Standard(s)     | Code must [be] successfully built and deployed into the staging environment.
 Acceptable Quality Level    | Successful build with a single command
 Method of Assessment        | Combination of manual review and automated testing
 Due Date                    | Every sprint
@@ -58,8 +64,8 @@ Performance Standard(s)     | NIST Security and Privacy Controls for Information
 Acceptable Quality Level    | Code submitted must be free of medium- and high-level static and dynamic security vulnerabilities
 Method of Assessment        | Clean tests resulting from a tool such as SonarQube or equivalent supported CI processes, along with documentation explaining any false positives
 Due Date                    | Every sprint
-Implementation              | **Automated, blocks merging.** OWASP scan occurs and reports vulnerability.
-Implementation Status       | **OWASP scan is run in Jenkins, blocks deploys but not merges.**
+Implementation              | **Automated, blocks merging.** OWASP scan reports any issues.
+Implementation Status       | **OWASP scan is run in Jenkins, and blocks deploys but not merges.** Should verify severity levels.
 
 **Deliverable 8**           | **User research**
 :----                       | :----
@@ -79,3 +85,13 @@ Due Date                    | As needed.
 Implementation              | **Automated, blocks merging.** SonarQube is set up in Jenkins, and blocks merging if code does not pass the Quality Gate. Some code can be excepted from quality scans if project leadership deems it necessary.
 Implementation Status       | **Not yet implemented.**
 
+## Code Review Checklist
+
+- [ ] Does the code meet the provided acceptance criteria? (Deliverable 1)
+- [ ] Does the code being submitted include proper tests? If appropriate, does it need unit tests or integration tests? (The overall code coverage check may pass even if the code being submitted isn't properly tested.) (Deliverable 2)
+- [ ] Do the `pa11y` config URLs cover every view that needs to be tested? (Deliverable 4)
+- [ ] What manual accessibility testing needs to be done? (Deliverable 4)
+- [ ] Does this provide major functionality that needs to be documented and diagrammed? (Deliverable 6)
+- [ ] Can related low-priority vulnerabilities be addressed, or low-priority dependencies be swapped out or updated? (Deliverable 7)
+- [ ] Does usability testing need to occur on this feature before or after release? (Deliverable 8)
+- [ ] Are there minor quality issues (e.g. code smells) that can be addressed within this sprint? Should a separate issue be opened for refactoring in the next sprint? (Deliverable 9)
