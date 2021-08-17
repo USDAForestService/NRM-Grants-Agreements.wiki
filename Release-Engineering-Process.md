@@ -1,0 +1,81 @@
+**Deliverable 1**           | **Accepted Features**
+-----                       | -----
+Performance Standard(s)     | At the beginning of each sprint, the Product Owner and development team will collaborate to define a set of user stories to be completed during the sprint. Acceptance criteria for each story will also be defined. The development team will deliver code and functionality to satisfy these user stories.
+Acceptable Quality Level    | Delivered code meets the acceptance criteria for each user story. Incomplete stories will be assessed and considered for inclusion in the next sprint.
+Method of Assessment        | Manual review
+Due Date                    | Every sprint
+Implementation              | To do
+Implementation Status       | To do
+
+**Deliverable 2**           | **Tested Code**
+-----                       | -----
+Performance Standard(s)     | Code delivered under the order must have substantial test code coverage. Version-controlled GHE(GitHub Enterprise) repository of code that comprises products that will remain in the government domain.
+Acceptable Quality Level    | Minimum of 90% test coverage of all code. All areas of code are meaningfully tested.
+Method of Assessment        | Combination of manual review and automated testing
+Due Date                    | Every sprint
+Implementation              | [Automatic] Code coverage is assessed by the test runners in both `api` and `frontend`. Both apps must pass the 90% threshold, otherwise the build fails and merging is blocked.
+Implementation Status       | **Not yet implemented.**
+
+**Deliverable 3**           | **Properly Styled Code**
+-----                       | -----
+Performance Standard(s)     | GSA 18F Front- End Guide
+Acceptable Quality Level    | 0 linting errors and 0 warnings
+Method of Assessment        | Combination of manual review and automated testing using tools such as SonarQube or equivalent
+Due Date                    | Every sprint
+Implementation              | [Automated, blocks merging] TypeScript code style is enforced for `api` and `frontend` using `prettier`. A `prettier-ignore` file holds exceptions, and is manually reviewed during code review.
+Implementation Status       | **Not yet implemented in Jenkins.** Done in CircleCI.
+
+**Deliverable 4**           | **Accessible**
+-----                       | -----
+Performance Standard(s)     | Web Content Accessibility Guidelines 2.1 AA standards
+Acceptable Quality Level    | 0 errors reported using an automated scanner and 0 errors reported in manual testing
+Method of Assessment        | Combined approach using automated and manual testing with tools equivalent to Accessibility Insights
+Due Date                    | Every sprint
+Implementation              | [Automated, blocks merging] `pa11y` tests every view/screen. [Manual] Code review ensures that `pa11y` is set up to cover every view. 
+Implementation Status       | **Not yet implemented.** Minimal implementation in CircleCI.
+
+**Deliverable 5**           | **Deployed**
+-----                       | -----
+Performance Standard(s)     | Code must successfully [be] built and deployed into the staging environment.
+Acceptable Quality Level    | Successful build with a single command
+Method of Assessment        | Combination of manual review and automated testing
+Due Date                    | Every sprint
+Implementation              | After a successful deploy into the staging environment, a manual set of tests and/or an automatic set of tests run with a web crawler test for functionality and regressions. Once these tests pass, the code is allowed to be deployed to production.
+Implementation Status       | **Not yet implemented.**
+
+**Deliverable 6**           | **Documented**
+-----                       | -----
+Performance Standard(s)     | Summary of user stories completed every two weeks. All dependencies are listed and the licenses are documented. Major functionality in the software/source code is documented, including system diagram and information.
+Acceptable Quality Level    | Combination of manual review and automated testing, if available
+Method of Assessment        | Manual review
+Due Date                    | Every sprint
+Implementation              | To do
+Implementation Status       | To do
+
+**Deliverable 7**           | **Secure**
+-----                       | -----
+Performance Standard(s)     | NIST Security and Privacy Controls for Information Systems and Organizations 800-53 Rev 5 and Open Web Application Security Project (OWASP) Application Security Verification Standard 3.0 os equivalent
+Acceptable Quality Level    | Code submitted must be free of medium- and high-level static and dynamic security vulnerabilities
+Method of Assessment        | Clean tests resulting from a tool such as SonarQube or equivalent supported CI processes, along with documentation explaining any false positives
+Due Date                    | Every sprint
+Implementation              | [Automatic, blocks merging] OWASP scan occurs and reports vulnerability.
+Implementation Status       | **OWASP scan is run in Jenkins, blocks deploys but not merges.**
+
+**Deliverable 8**           | **User research**
+-----                       | -----
+Performance Standard(s)     | Usability testing and other user research methods must be conducted at regular intervals throughout the development process (not just at the beginning or end).
+Acceptable Quality Level    | Research plans and artifacts from usability testing and/or other research methods with end users are available at the end of every applicable sprint, in accordance with the contractor’s research plan.
+Method of Assessment        | FS will manually evaluate the artifacts based on a research plan provided by the contractor at the end of the second sprint and every applicable sprint thereafter.
+Due Date                    | As needed
+Implementation              | To do
+Implementation Status       | To do
+
+**[Non-QASP] Deliverable 9**| **Code quality**
+-----                       | -----
+Performance Standard(s)     | Merged code is considered high quality, and is generally free.
+Acceptable Quality Level    | 0 bugs and a passes the Quality Gate. If possible, set at B-level quality or higher.
+Method of Assessment        | SonarQube static analysis scans for code quality.
+Due Date                    | As needed.
+Implementation              | [Automatic, blocks merging] SonarQube is set up in Jenkins, and blocks merging if code does not pass the Quality Gate. Some code can be excepted from quality scans if project leadership deems it necessary.
+Implementation Status       | **Not yet implemented.**
+
