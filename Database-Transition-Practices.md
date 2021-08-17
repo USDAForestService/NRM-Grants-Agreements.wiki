@@ -5,6 +5,7 @@ Does your code write to the database (create, update, edit)? If so:
 - [ ] Have you checked with the legacy team about the proposed changes?
 - [ ] Have you written database tests in api/spec/data that ensure the right data structures are being created in the legacy database?
 - [ ] Have you reviewed the code with the appropriate legacy team members?
+- [ ] Have you tested the running code in our staging environment to make sure that it works with the code in NRM's legacy development environment?
 
 **Background**
 
