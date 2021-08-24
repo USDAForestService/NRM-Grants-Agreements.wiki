@@ -8,7 +8,7 @@ Based on [ADR 2](https://github.com/USDAForestService/NRM-Grants-Agreements/disc
 
 Jenkins configuration is kept in a separate repository hosted by the Forest Service / USDA. Updates are almost always done in partnership with the Forest Service's Cloud Foundation team. To request support, [email Matt Reiss](mailto:matthew.reiss@usda.gov).
 
-The repository is available on the FS/USDA GitHub Enterprise at [forest-service/CI-CD-Program][jenkins]. (🔒 This requires a USDA eAuth account and access to FS/USDA GitHub Enterprise, which can be requested from [Chaochung Tsai](mailto:chaochung.tsai@usda.gov).
+The repository is available on the FS/USDA GitHub Enterprise at [forest-service/CI-CD-Program][jenkins]. (🔒 This requires a USDA eAuth account and access to FS/USDA GitHub Enterprise, which can be requested from [Chaochung Tsai](mailto:chaochung.tsai@usda.gov)).
 
 The Jenkinsfile references steps from the CI/CD Program's Step library.
 
