@@ -26,12 +26,11 @@ Check out the current code | --- | Git | ✅ | ✅ | ---
 Install dependencies for all parts of the technology stack | | NPM, pip (deprecated) | **To do** | ✅ | 5
 Check code style | All TypeScript files in `src/` folders conform to Prettier style | Prettier | **To do** | ✅ | 3
 Check code quality | All files pass the Quality Gate (TBD) | SonarQube | **To do** | **To do** | 9 (Non-QASP)
-Check code security | No medium- or high-severity vulnerabilities detected | SonarQube, Bandit (deprecated) | **To do** | ✅ | 7
+Check code security | No medium- or high-severity vulnerabilities detected | SonarQube, Bandit (deprecated) | **Partial** | ✅ | 7
+Check dependency security vulnerabilities | No medium- or high-severity vulnerabilities detected | OWASP | **Partial** | **To do** | 7
 Create the database | Successful creation | Django (deprecated) | **To do** | ✅ | 5
 Run spec and code coverage for both API and frontend | All tests pass, >= 90% code covered by tests | Jasmine, pip (deprecated) | **To do** | **Partial** | 2
 Run accessibility tests against a server contained in the isolated build | All tests pass | django (deprecated), pa11y | **To do** | **Partial** | 4
-
-
 
 1. Tools marked (deprecated) are part of or support the Django/Python stack. For example, the database migration task is done in Django and must be transitioned to the Angular/Express/TypeScript stack.
 2. Steps are ordered for fast failure: for example, we run static analysis checks (code style, quality, security) before longer steps like setting up the database and running integration tests.
