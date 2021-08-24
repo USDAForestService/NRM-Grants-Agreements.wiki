@@ -1,5 +1,11 @@
 # Release Engineering Process & Practices
 
+This document contains:
+
+- Quality Assurance Surveillance Plan (QASP) and Implementation Details
+- CI/CD Pipeline
+- Code Review Checklist
+
 ## Quality Assurance Surveillance Plan (QASP) and Implementation Details
 
 The following tables list QASP deliverables (from the RFQ Statement of Objectives) and other quality requirements. "Implementation" describes how this quality check will be implemented. "Implementation Status" details whether this check has yet been implemented in the CI/CD pipeline and elsewhere.
@@ -85,13 +91,21 @@ Due Date                    | As needed.
 Implementation              | **Automated, blocks merging.** SonarQube is set up in Jenkins, and blocks merging if code does not pass the Quality Gate. Some code can be excepted from quality scans if project leadership deems it necessary.
 Implementation Status       | **Not yet implemented.**
 
+## CI/CD Pipeline
+
+The CI/CD pipeline runs many of the automated checks specified by the QASP.
+
+[See the CI/CD Pipeline page for more details.](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/CI-CD-Pipeline)
+
+**Note:** Some information may be duplicated and out of sync between these two pages.
+
 ## Code Review Checklist
 
-- [ ] Does the code meet the provided acceptance criteria? (Deliverable 1)
-- [ ] Does the code being submitted include proper tests? If appropriate, does it need unit tests or integration tests? (The overall code coverage check may pass even if the code being submitted isn't properly tested.) (Deliverable 2)
-- [ ] Do the `pa11y` config URLs cover every view that needs to be tested? (Deliverable 4)
-- [ ] What manual accessibility testing needs to be done? (Deliverable 4)
-- [ ] Does this provide major functionality that needs to be documented and diagrammed? (Deliverable 6)
-- [ ] Can related low-priority vulnerabilities be addressed, or low-priority dependencies be swapped out or updated? (Deliverable 7)
-- [ ] Does usability testing need to occur on this feature before or after release? (Deliverable 8)
-- [ ] Are there minor quality issues (e.g. code smells) that can be addressed within this sprint? Should a separate issue be opened for refactoring in the next sprint? (Deliverable 9)
+- [ ] Does the code meet the provided acceptance criteria? (**Deliverable 1**)
+- [ ] Does the code being submitted include proper tests? If appropriate, does it need unit tests or integration tests? (The overall code coverage check may pass even if the code being submitted isn't properly tested.) (**Deliverable 2**)
+- [ ] Do the `pa11y` config URLs cover every view that needs to be tested? (**Deliverable 4**)
+- [ ] What manual accessibility testing needs to be done? (**Deliverable 4**)
+- [ ] Does this provide major functionality that needs to be documented and diagrammed? (**Deliverable 6**)
+- [ ] Can related low-priority vulnerabilities be addressed, or low-priority dependencies be swapped out or updated? (**Deliverable 7**)
+- [ ] Does usability testing need to occur on this feature before or after release? (**Deliverable 8**)
+- [ ] Are there minor quality issues (e.g. code smells) that can be addressed within this sprint? Should a separate issue be opened for refactoring in the next sprint? (**Deliverable 9**)
