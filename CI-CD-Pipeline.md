@@ -20,20 +20,23 @@ For each Pull Request (and each commit to an open Pull Request branch), the foll
 - [ ] Ensure that Jenkins reports back to the GitHub Checks API, in order to prevent merging code until all checks pass.
 - [ ] Figure out the Continuous Deployment strategy: do merges to `development` automatically deploy to the Forest Service AWS development environment? Are integration tests run on a staging environment? Are merges to `main` automatically deployed to production?
 
-Step | Pass Criteria | Tool(s) Used | Jenkins | CircleCI | [Deliverable][releases]
-:----|:--------------|:-------------|:-------:|:--------:|:-----------------------
-Check out the current code | --- | Git | ✅ | ✅ | ---
-Install dependencies for all parts of the technology stack | | NPM, pip (deprecated) | **To do** | ✅ | 5
-Check code style | All TypeScript files in `src/` folders conform to Prettier style | Prettier | **To do** | ✅ | 3
-Check code quality | All files pass the Quality Gate (TBD) | SonarQube | **To do** | **To do** | 9 (Non-QASP)
-Check code security | No medium- or high-severity vulnerabilities detected | SonarQube, Bandit (deprecated) | **Partial** | ✅ | 7
-Check dependency security vulnerabilities | No medium- or high-severity vulnerabilities detected | OWASP | **Partial** | **To do** | 7
-Create the database | Successful creation | Django (deprecated) | **To do** | ✅ | 5
-Run spec and code coverage for both API and frontend | All tests pass, >= 90% code covered by tests | Jasmine, pip (deprecated) | **To do** | **Partial** | 2
-Run accessibility tests against a server contained in the isolated build | All tests pass | django (deprecated), pa11y | **To do** | **Partial** | 4
+Step | Pass Criteria | Implementation | Tool(s) Used | Jenkins Status | [Deliverable][releases]
+:----|:--------------|:---------------|:-------------|:-------:|:-----------------------
+Check out the current code (pushed branch) | --- | --- | Git | ✅ | ---
+Install dependencies for all parts of the technology stack | --- | `npm install` in api & frontend | NPM | **To do** | 5
+Check code style | All TypeScript files in `src/` folders conform to Prettier style | `npx prettier --write api/src/**/.ts && npx prettier --write frontend/src/**/.ts` | Prettier | **To do** | 3
+Check code quality | All files pass the Quality Gate (TBD) | **To do**: Set up to have a Quality Gate (What's the standard? B grade and higher?) | SonarQube | **To do** | 9 (Non-QASP)
+Check code security | No medium- or high-severity vulnerabilities detected | **To do**: Run security analysis on code, both api and frontend | SonarQube | **Partial** | 7
+Check dependency security vulnerabilities | No medium- or high-severity vulnerabilities detected | **To document** | OWASP | **Partial** | 7
+Create the database | Successful creation | **To do**: Figure out how to migrate using TypeScript/bash | **To do** | **To do** | 5
+Run spec and code coverage for both API and frontend | All tests pass, >= 90% code covered by tests | `npm run test` in api & frontend, using Docker Compose; need to figure out how to check coverage with Jasmine | Jasmine, Docker Compose | **To do** | 2
+Run accessibility tests against a server contained in the isolated build | All tests pass | `pa11y-ci` in project root, running against a config file in git | pa11y | **To do** | 4
 
-1. Tools marked (deprecated) are part of or support the Django/Python stack. For example, the database migration task is done in Django and must be transitioned to the Angular/Express/TypeScript stack.
-2. Steps are ordered for fast failure: for example, we run static analysis checks (code style, quality, security) before longer steps like setting up the database and running integration tests.
+1. Steps should be ordered for fast failure: for example, we run static analysis checks (code style, quality, security) before longer steps like setting up the database and running integration tests.
+2. Jenkins Status indicates whether a check is implemented in Jenkins.
+    - **To do**: hasn't been added.
+    - **Partial**: may have been added but incomplete, or doesn't block merging via GitHub Checks API.
+    - ✅: Added, complete, and blocks merging via GitHub Checks API.
 
 [jenkins]: https://code.fs.usda.gov/forest-service/CI-CD-Program/tree/master/pipeline-configuration/NRM.Grants-Agreements
 [releases]: https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Release-Engineering-Process#quality-assurance-surveillance-plan-qasp-and-implementation-details
