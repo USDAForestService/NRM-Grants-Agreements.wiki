@@ -6,17 +6,19 @@ Based on [ADR 2](https://github.com/USDAForestService/NRM-Grants-Agreements/disc
 
 # Access & Updates
 
-Jenkins configuration is kept in a separate repository hosted by the Forest Service / USDA. Updates are almost always done in partnership with the Forest Service's Cloud Foundation team.
+Jenkins configuration is kept in a separate repository hosted by the Forest Service / USDA. Updates are almost always done in partnership with the Forest Service's Cloud Foundation team. To request support, [email Matt Reiss](mailto:matthew.reiss@usda.gov).
 
-The repository is available on the FS/USDA GitHub Enterprise at [forest-service/CI-CD-Program][jenkins] (🔒 requires partial USDA onboarding).
+The repository is available on the FS/USDA GitHub Enterprise at [forest-service/CI-CD-Program][jenkins]. (🔒 This requires a USDA eAuth account and access to FS/USDA GitHub Enterprise, which can be requested from [Chaochung Tsai](mailto:chaochung.tsai@usda.gov).
 
 The Jenkinsfile references steps from the CI/CD Program's Step library.
 
-# Each Release
+# Checks
 
-During each release, the following steps occur. All of the steps must pass for code to be merged.
+For each Pull Request (and each commit to an open Pull Request branch), the following steps and checks occur. All of the checks must pass for code to be merged into deployable branches (development, main).
 
-**To do**: Ensure that Jenkins reports back to the GitHub Checks API, in order to prevent merging code until all checks pass.
+### Main to do list:
+- [ ] Ensure that Jenkins reports back to the GitHub Checks API, in order to prevent merging code until all checks pass.
+- [ ] Figure out the Continuous Deployment strategy: do merges to `development` automatically deploy to the Forest Service AWS development environment? Are integration tests run on a staging environment? Are merges to `main` automatically deployed to production?
 
 Step | Pass Criteria | Tool(s) Used | Jenkins | CircleCI | [Deliverable][releases]
 :----|:--------------|:-------------|:-------:|:--------:|:-----------------------
