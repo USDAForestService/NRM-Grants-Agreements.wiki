@@ -29,7 +29,7 @@ Check code quality | All files pass the Quality Gate (TBD) | **To do**: Set up t
 Check code security | No medium- or high-severity vulnerabilities detected | **To do**: Run security analysis on code, both api and frontend | SonarQube | **Partial** | 7
 Check dependency security vulnerabilities | No medium- or high-severity vulnerabilities detected | **To document** | OWASP | **Partial** | 7
 Create the database | Successful creation | **To do**: Figure out how to migrate using TypeScript/bash | **To do** | **To do** | 5
-Run spec and code coverage for both API and frontend | All tests pass, >= 90% code covered by tests | `npm run test` in api & frontend, using Docker Compose; need to figure out how to check coverage with Jasmine | Jasmine, Docker Compose | **To do** | 2
+Run spec and code coverage for both API and frontend | All tests pass, >= 90% code covered by tests | `npm run test` in api & frontend, using Docker Compose; need to figure out how to check coverage of Jasmine tests | Jasmine, Docker Compose | **To do** | 2
 Run accessibility tests against a server contained in the isolated build | All tests pass | `pa11y-ci` in project root, running against a config file in git | pa11y | **To do** | 4
 
 1. Steps should be ordered for fast failure: for example, we run static analysis checks (code style, quality, security) before longer steps like setting up the database and running integration tests.
