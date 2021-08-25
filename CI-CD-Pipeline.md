@@ -18,6 +18,7 @@ For each Pull Request (and each commit to an open Pull Request branch), the foll
 
 ### Main to do list:
 - [ ] Ensure that Jenkins reports back to the GitHub Checks API, in order to prevent merging code until all checks pass.
+- [ ] Set up a GitHub integration with Teams for notification purposes.
 - [ ] Figure out the Continuous Deployment strategy: do merges to `development` automatically deploy to the Forest Service AWS development environment? Are integration tests run on a staging environment? Are merges to `main` automatically deployed to production?
 
 Step | Pass Criteria | Implementation | Tool(s) Used | Jenkins Status | [Deliverable][releases]
