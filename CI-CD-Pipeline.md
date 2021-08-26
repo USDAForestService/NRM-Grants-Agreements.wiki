@@ -25,7 +25,7 @@ Step | Pass Criteria | Implementation | Tool(s) Used | Jenkins Status | [Deliver
 :----|:--------------|:---------------|:-------------|:-------:|:-----------------------
 Check out the current code (pushed branch) | --- | --- | Git | ✅ | ---
 Install dependencies for all parts of the technology stack | --- | `npm install` in api & frontend | NPM | **To do** | 5
-Check code style | All TypeScript files in `src/` folders conform to Prettier style | `npx prettier --write api/src/**/.ts && npx prettier --write frontend/src/**/.ts` | Prettier | **To do** | 3
+Check code style | All TypeScript files in `src/` folders conform to Prettier style | `npx prettier --check api/src/**/.ts && npx prettier --check frontend/src/**/.ts` | Prettier | **To do** | 3
 Check code quality | All files pass the Quality Gate (TBD) | **To do**: Set up to have a Quality Gate (What's the standard? B grade and higher?) | SonarQube | **To do** | 9 (Non-QASP)
 Check code security | No medium- or high-severity vulnerabilities detected | **To do**: Run security analysis on code, both api and frontend | SonarQube | **Partial** | 7
 Check dependency security vulnerabilities | No medium- or high-severity vulnerabilities detected | **To document** | OWASP | **Partial** | 7
