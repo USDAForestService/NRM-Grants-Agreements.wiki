@@ -1,1 +1,9 @@
-Coming soon!
+## Design audits of current system
+*[IA of current system and it's "tab" structure](https://app.mural.co/t/gsa6/m/gsa6/1621276440616/11492d54e1410f10eac2ec755a6d0428f19c8ab9?sender=christinebath3283)
+*🔒 Video walk through with Jay showing current system
+
+## Guides for design work
+* [Accessibility for teams](https://accessibility.digital.gov/): Documents accessibility considerations across 
+* [Plainlanguage.gov](https://www.plainlanguage.gov/guidelines/): Guidance for writing clearly 
+* [18F UX guide](https://ux-guide.18f.gov/): Guidance on user research practices in government
+* [18F federal grant reporting](https://github.com/18F/federal-grant-reporting): A open repo from a project around grant tracking, which includes some UI investigation
