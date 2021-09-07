@@ -14,11 +14,11 @@
 * [Platform and Technologies](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Platform-and-Technologies)
 
 **Design**
-[Our approach]()
-[Visual styles]()
-[Design tools]()
-[Design activities]()
-[Additional resources]()
+* [Our approach]()
+* [Visual styles]()
+* [Design tools]()
+* [Design activities]()
+* [Additional resources]()
 
 **User research**
 * [Journey map](https://github.com/18F/NRM-Grants-Agreements/wiki/User-journey)
