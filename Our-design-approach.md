@@ -1,5 +1,3 @@
-# Our design approach
-
 In working with the G&A team, we’ve developed a few design practices:
 
 * **Get others involved**: We want the people affected by design decisions to be a part of making those decisions. We’ll often review designs with G&A staff, hold regular usability tests with people who use the NRM G&A application, and host design workshops within and outside the team.
