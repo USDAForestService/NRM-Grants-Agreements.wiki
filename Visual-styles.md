@@ -10,7 +10,7 @@ The USFS has experimented with different implementations of USWDS. A USWDS theme
 Our early prototypes do not include USFS branding or a USFS theme yet. But, we have collected resources that can be useful for future teams: 
 
 * 🔒 [Forest Service style guide and branding guidelines](https://usdagcc.sharepoint.com/sites/fs-wo-oc/SitePages/Visual-Standards-Home.aspx)
-* 🔒 [USWDS theme files from fs.usda.gov/]()https://usfs.app.box.com/folder/144971964070)
+* 🔒 [USWDS theme files from fs.usda.gov/](https://usfs.app.box.com/folder/144971964070)
 * 🔒 [Automated styleguide via Drupal from fs.usda.gov](https://cms.fs.usda.gov/simple-styleguide) 
 * 🔒 [USFS Digital playbook by EAD, uses USWDS1](https://code.fs.usda.gov/pages/forest-service/Forest-Service-Digital-Playbook/)
 * [USDA digital strategy playbook](https://www.usda.gov/digital-strategy)
