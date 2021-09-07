@@ -14,7 +14,7 @@
 * [Platform and Technologies](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Platform-and-Technologies)
 
 **Design**
-* [Our approach]()
+* [Our design approach](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Our-design-approach)
 * [Visual styles]()
 * [Design tools]()
 * [Design activities]()
