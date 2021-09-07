@@ -16,8 +16,9 @@
 **Design**
 * [Our design approach](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Our-design-approach)
 * [Visual styles](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Visual-styles)
-* [Design tools]()
+* [Design tools](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Design-tools)
 * [Design activities]()
+* [Design debt]()
 * [Additional resources]()
 
 **User research**
