@@ -19,7 +19,7 @@
 * [Design tools](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Design-tools)
 * [Design activities](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Design-activities)
 * [Design debt](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Design-debt)
-* [Additional resources]()
+* [Additional design resources](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Additional-design-resources)
 
 **User research**
 * [Journey map](https://github.com/18F/NRM-Grants-Agreements/wiki/User-journey)
