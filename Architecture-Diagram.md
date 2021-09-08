@@ -9,3 +9,19 @@ There are a few additional integrations where we are still researching the detai
 - SAM.gov
 
 ## Incremental Evolution
+
+The modernized application will emerge through a sequence of smaller changes represented here
+
+### Module 1
+
+![Module 1 Simplified Systems Diagram](images/module1_diagram.png)
+
+
+### Module 2
+
+![Module 2 Simplified Systems Diagram](images/module2_diagram.png)
+
+
+### Module 3
+
+![Module 3 Simplified Systems Diagram](images/module3_diagram.png)
