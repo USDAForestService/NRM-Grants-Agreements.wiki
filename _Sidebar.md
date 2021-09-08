@@ -4,7 +4,7 @@
 * [Problem statement](https://github.com/18F/NRM-Grants-Agreements/wiki#overarching-problem-statement)
 * [Product vision](https://github.com/18F/NRM-Grants-Agreements/wiki#product-vision)
 * [Product roadmap](https://github.com/18F/NRM-Grants-Agreements/wiki/Product-roadmap)
-* [Architecture diagram](https://github.com/18F/NRM-Grants-Agreements/wiki/Module-1-data-flow-diagram)
+* [Architecture diagram](https://github.com/18F/NRM-Grants-Agreements/wiki/Architecture-diagram)
 
 **How we work**
 * [Code of Conduct](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Code-of-conduct)
