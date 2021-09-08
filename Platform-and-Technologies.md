@@ -32,8 +32,10 @@ At present, we're using the following languages, platforms, and tools to support
 - [by default, ADR to come] **Jasmine** (CI, local): default test framework for Angular frontend
 - [by default, ADR to come] **Jasmine** (CI, local): test framework for NodeJS/Express, aligns with Angular frontend to reduce context switching
 
-## Original Prototype
 
+## Original Prototype
+<details>
+<summary>There was an initial prototype application developed on a different platform.</summary>
 The application is cloud-native, server-side rendered, and written in Python using the Django web application framework. 
 
 The Grants and Agreements application has some particular features that inform the decision making:
@@ -63,3 +65,4 @@ The long time horizon of this application argue for a mature web application fra
 * Python is an excellent glue language for interconnecting other things. We can allow inter-operability using that.
 * Python and Django operates very well with the FS CIO standards for cloud, CI/CD, cybersecurity, etc.
 * Django isn’t just convenient for prototyping. We considered micro-frameworks such as Flask, but the model-template-view setup is well suited for this application and provides the tools out of the box to make these types of applications easily.
+</details>
