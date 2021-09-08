@@ -1,4 +1,6 @@
-This is a record of the tools we used and why. Note: Every team is different and may be more comfortable with different tools. That’s fine!
+This is a record of the tools we used and why. 
+
+Note: Every team is different and may be more comfortable with different tools. That’s fine!
  
 ## For collaborative discussion, diagramming and whiteboarding
 ### [Mural](https://www.mural.co/)
