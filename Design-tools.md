@@ -3,7 +3,7 @@ This is a record of the tools we used and why.
 Note: Every team is different and may be more comfortable with different tools. That’s fine!
  
 ## For collaborative discussion, diagramming and whiteboarding
-### [Mural](https://www.mural.co/)
+### Mural
 * We used Mural for lots of things. It helped us facilitate collaborative discussions and workshops, diagram and whiteboard, and even make lightweight design artifacts.
 * A benefit of Mural is that, with the right permissions, people could view and contribute to the board without an account. 
 * But, Mural has a steep learning curve and is not accessible or easy for many people. It relies heavily on zooming and motor controls for navigation, and requires new users to learn new and sometimes unfamiliar UI patterns to contribute. 
@@ -15,7 +15,7 @@ Note: Every team is different and may be more comfortable with different tools. 
 
 ## For wireframing and user interface design
 
-### [Figma](https://www.figma.com/)
+### Figma
 * We used Figma for creating wireframes and low and mid-fi designs for testing.You can access our [Figma file here](https://www.figma.com/file/AOWq8IWGSAUGZiqZ1nZSeF/USFS-Grants-and-Agreements-Playground?node-id=804%3A0).
 * One of the key reasons we picked Figma over other design programs is that it can be accessed via a web browser, which makes design work more available to more people. Invited team members can also edit the file and comment directly on mock ups.
 * We used the [TrussWorks USWDS community file](https://www.figma.com/community/file/836611771720754351) as a jumping off point for components, then added project specific styles, components, and state changes as needed. 
@@ -26,8 +26,8 @@ We also regularly used pen and paper sketching, Mural, and collaborative docs to
 
 ## For testing design work 
 
-### [Invision](https://www.invisionapp.com/) 
-* We used Invision for building and sharing clickable prototypes during usability tests. You can see the prototypes we tested in [Design Activities](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Design-activities).
+### Invision
+* We used Invision for building and sharing clickable prototypes during usability tests. You can see the prototypes we tested in the [timeline of design activities](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Timeline-of-design-activities).
 * We chose Invision over Figma prototyping because Invision works in Internet Explorer, which is still widely used by USFS staff and comes installed on USFS machines. 
 * However, these clickable prototypes are not accessible to screen readers and less flexible for testing multiple viewports and browser settings. We recommend moving towards more testing with live code.
 
