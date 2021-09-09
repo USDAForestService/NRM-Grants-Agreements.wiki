@@ -16,11 +16,12 @@ Note: Every team is different and may be more comfortable with different tools. 
 ## For wireframing and user interface design
 
 ### Figma
-* We used Figma for creating wireframes and low and mid-fi designs for testing.You can access our [Figma file here](https://www.figma.com/file/AOWq8IWGSAUGZiqZ1nZSeF/USFS-Grants-and-Agreements-Playground?node-id=804%3A0).
+* We used Figma for creating wireframes and low and mid-fi designs for testing. You can access our [Figma file here](https://www.figma.com/file/AOWq8IWGSAUGZiqZ1nZSeF/USFS-Grants-and-Agreements-Playground?node-id=804%3A0).
 * One of the key reasons we picked Figma over other design programs is that it can be accessed via a web browser, which makes design work more available to more people. Invited team members can also edit the file and comment directly on mock ups.
 * We used the [TrussWorks USWDS community file](https://www.figma.com/community/file/836611771720754351) as a jumping off point for components, then added project specific styles, components, and state changes as needed. 
 * [USWDS provides similar component libraries for other design software programs.](https://designsystem.digital.gov/documentation/designers/) 
 * One downside to Figma is its limited PDF exporting settings, which makes it difficult to generate text selectable, accessible PDFs consistently.
+* Another limitation is exporting into other design software programs. This is a common challenge for designers. We've identified [plug ins that help with this](https://www.figma.com/community/plugin/849159306117999028/Convertify-Figma-to-Sketch%2FXD), but this is still a growth area for Figma. 
 
 We also regularly used pen and paper sketching, Mural, and collaborative docs to outline and explore design concepts.
 
