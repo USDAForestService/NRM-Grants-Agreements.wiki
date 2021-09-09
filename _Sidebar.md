@@ -22,7 +22,7 @@
 * [Our design approach](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Our-design-approach)
 * [Visual styles](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Visual-styles)
 * [Design tools](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Design-tools)
-* [Design timeline](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Design-activities)
+* [Timeline of design activities](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Timeline-of-design-activities)
 * [Design debt](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Known-design-debt)
 * [Additional design resources](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Additional-design-resources)
 
