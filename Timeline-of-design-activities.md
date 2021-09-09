@@ -6,6 +6,13 @@ You can access our Figma design files and notes in [Figma (read only)](https://w
 Here’s an overview of work that’s been done so far. You may also be interested in reviewing known [design debt](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Known-design-debt), which documents areas that need further exploration. 
 
 * [December 2020: User roles and needs statements](#December-2020-User-roles-and-needs-statements)
+* [January 2021: Journey Map](#january-2021-journey-map)
+* [February 2021: Design workshop](#february-2021-design-workshop)
+* [March 2021: Personalized dashboards](#march-2021-personalized-dashboards)
+* [April - May 2021: Proposal creation](#april---may-2021-proposal-creation)
+* [June-Aug.: 2021 G&A Workflow and storyboard](#june-aug-2021-ga-workflow-and-storyboard)
+* [July 2021: Funding in proposal creation](#july-2021-funding-in-proposal-creation)
+* [August 2021: Reviewing proposals](#august-2021-reviewing-proposals)
 
 ## December 2020: User roles and needs statements
 As part of our initial Path Analysis, we talked to Program Managers, Cooperators, Grants Management Specialists and Budget Analysts to understand how they currently work, their goals, needs, and pain points. 
