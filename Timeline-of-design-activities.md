@@ -42,7 +42,7 @@ After our initial discovery research, we wanted to validate what we had heard an
 * Co-designing solutions to priority pain points and how we'll achieve the vision
 
 ### Artifacts
-* 🔒[Workshop deck](https://usfs.app.box.com/folder/144972129678)
+* 🔒 [Workshop deck](https://usfs.app.box.com/folder/144972129678)
 * Day 1: [Pain points](https://app.mural.co/t/gsa6/m/gsa6/1630680836131/2309f7e422901dd09555f7d6828f8f7dea004aaf?sender=christinebath3283)
 * Day 2: [Harms and sketching synthesis](https://app.mural.co/t/gsa6/m/gsa6/1630520249559/60d559fd62a29b088e2d4c71dbf42f5c1d007dd9?sender=christinebath3283)
 
@@ -82,7 +82,7 @@ During this time we formed ideas of the short and long term roadmap for G&A. We 
 
 ### Artifacts
 * Clickable prototype of [dashboard and create proposal flow](https://gsa.invisionapp.com/console/share/9610WO0NRF7V/619008505)
-* 🔒[Usability test plan](https://usfs.app.box.com/file/853783850786)
+* 🔒 [Usability test plan](https://usfs.app.box.com/file/853783850786)
 
 ### Did we test this?
 * Yes! Read the [research recap](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021)
@@ -101,8 +101,8 @@ After additional stakeholder conversations, we started considering what a G&A wo
 ### Artifacts
 * [Proposed to-be workflow Mural](https://app.mural.co/t/gsa6/m/gsa6/1624379057943/2a98b1294a17025d86e3e7d95a2e509ab4f1740f?sender=melissabraxton2796)
 * [Storyboard](https://app.mural.co/t/gsa6/m/gsa6/1622666959136/f3510893cede75a81bda5c34fba06cd41b64e462?sender=melissabraxton2796) + [Scaled back version we used for testing](https://app.mural.co/t/gsa6/m/gsa6/1626813622927/eaad83325b5c0d4127e12f88d5d9a1ee7d1c49ee?sender=christinebath3283)
-* 🔒[Task level data mapping sheet](https://docs.google.com/spreadsheets/d/1x7zI0WmNWup8j8Iy0IP2hATraErzzzLSUIaBp5skAOs/edit#gid=0) for proposed workflow (outgoing fund participating agreements)
-* 🔒[Research plan](https://usfs.app.box.com/file/853783850786)
+* 🔒 [Task level data mapping sheet](https://usfs.app.box.com/file/857937869530?s=x5ztu8cdyyqdranp9zkkd1prm7e4qod2) for proposed workflow (outgoing fund participating agreements)
+* 🔒 [Research plan](https://usfs.app.box.com/file/853783850786)
 
 ### Did we test this? 
 * Yes! Check out the [research recap here](https://docs.google.com/presentation/d/1TgURKlZaNAwLOGNeDVuR-2E9EPhC9FYRQHfnKauqH0c/edit#slide=id.g118c086a31_0_21).
