@@ -3,7 +3,7 @@
 
 You can access our Figma design files and notes in [Figma (read only)](https://www.figma.com/file/AOWq8IWGSAUGZiqZ1nZSeF/USFS-Grants-and-Agreements-Playground?node-id=804%3A0). With a Figma account, you can duplicate it to create an editable file.
 
-Here’s an overview of work that’s been done so far. You may also be interested in reviewing known design debt, which documents areas that need further exploration. 
+Here’s an overview of work that’s been done so far. You may also be interested in reviewing known [design debt](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Known-design-debt), which documents areas that need further exploration. 
 
 ## December 2020: User roles and needs statements
 As part of our initial Path Analysis, we talked to Program Managers, Cooperators, Grants Management Specialists and Budget Analysts to understand how they currently work, their goals, needs, and pain points. 
