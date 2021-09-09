@@ -5,6 +5,13 @@ This repo contains documentation describing our collaboration with the United St
 * **Sponsors** and **product managers** might want to check out the [project background](https://github.com/18F/NRM-Grants-Agreements/wiki#background), [product vision](https://github.com/18F/NRM-Grants-Agreements/wiki#product-vision) and [product roadmap](https://github.com/18F/NRM-Grants-Agreements/wiki/Product-roadmap).
 * **Designers** might want to check out the [journey map](https://github.com/18F/NRM-Grants-Agreements/wiki/User-journey), [a timeline of design activities](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Timeline-of-design-activities) and [user roles, goals, and needs](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/G&A-User-Roles-Goals-and-Needs-Statements). 
 
+## Status: Sept 2021
+Currently we are pausing on product development to focus on aligning the team on:
+* The vision for the product
+* Identifying roles and responsibilities in G&A. 
+
+Our current product team is being refocused for now. 
+
 # Background 
 
 ## Problem space
