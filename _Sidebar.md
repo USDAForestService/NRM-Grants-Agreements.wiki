@@ -27,6 +27,7 @@
 * [Additional design resources](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Additional-design-resources)
 
 **User research**
+* [Roles and recruiting criteria](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Roles-and-recruiting-criteria)
 * [Journey map](https://github.com/18F/NRM-Grants-Agreements/wiki/User-journey)
 * [May 2021 - User research report](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021)
 * [March 2021 - User research topline](https://github.com/18F/NRM-Grants-Agreements/wiki/User-research-topline-----Sprint-3,-March-2021)
