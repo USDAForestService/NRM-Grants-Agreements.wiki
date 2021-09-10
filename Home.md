@@ -6,11 +6,14 @@ This repo contains documentation describing our collaboration with the United St
 * **Designers** might want to check out the [journey map](https://github.com/18F/NRM-Grants-Agreements/wiki/User-journey), [a timeline of design activities](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Timeline-of-design-activities) and [user roles, goals, and needs](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/G&A-User-Roles-Goals-and-Needs-Statements). 
 
 ## Status: September 2021
-Currently we are pausing with product development to get alignment across Forest Service on:
+
+18F had been working with Forest Service to prepare this project to be ready for a vendor to begin product development. We focused on user research, experimentation and prototyping to de-risk core functionality, rather than developing the solution following the Product Roadmap.
+
+We are pausing this work to get alignment across Forest Service on:
 * The vision for the product
 * The roles and responsibilities for product development. 
 
-The present product development-focused team is being re-assigned and a reconfigured team will work on these alignment issues. 
+The present product development-oriented team is being re-assigned and a reconfigured team will work on these alignment issues. 
 
 # Background 
 
