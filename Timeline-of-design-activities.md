@@ -18,7 +18,7 @@ Here’s an overview of work that’s been done so far. You may also be interest
 As part of our initial Path Analysis, we talked to Program Managers, Cooperators, Grants Management Specialists and Budget Analysts to understand how they currently work, their goals, needs, and pain points. 
 
 ### Artifacts
-* [User role descriptions and needs](https://docs.google.com/document/d/1WD5a2ma1kXeFpSpjBAmfiWBRxxYC4JNUbDF_WE77ulY/edit)
+* [User role descriptions and needs](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/G&A-User-Roles,-Goals,-and-Needs-Statements)
 
 ### Did we come back to this? 
 Yes! This document informed our Journey Map, product roadmap, and draft RFQ. We continued to learn about needs and pain points in all the worm that followed, and move to a more comprehensive log of user needs [here](https://docs.google.com/spreadsheets/d/1_uhFjs-SaQztfjPYIJ5o6-0AXnJU05AdGzTBcs5U7ak/edit#gid=0).
