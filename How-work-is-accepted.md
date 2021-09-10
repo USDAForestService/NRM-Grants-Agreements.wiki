@@ -11,7 +11,7 @@ The Product owner reviews and accepts design work throughout the project.  (Desi
 ## How technical work is reviewed and accepted
 The technical lead reviews and accepts technical work throughout the project. (Technical work includes things like code styling, testing, and documentation.) Tech lead reviews often take the form of [code reviews][codereview] on Github pull requests.
 
-See the [Code Review][codereview] section of the Release Engineering Process page.
+See the [Code Review][codereview] section of the Release Engineering Process page. \
 See the [QASP][qasp] section of the Release Engineering Process page for technical QASP provisions.
 
 [codereview]: https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Release-Engineering-Process#code-review-checklist
