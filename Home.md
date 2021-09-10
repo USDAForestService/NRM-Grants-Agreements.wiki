@@ -13,7 +13,7 @@ We are pausing this work to get alignment across Forest Service on:
 * The vision for the product
 * The roles and responsibilities for product development. 
 
-The present product development-oriented team is being re-assigned and a reconfigured team will work on these alignment issues. 
+The present prototyping team is being re-assigned and a reconfigured team will work on these alignment issues. 
 
 # Background 
 
