@@ -2,9 +2,20 @@
 
 This is a high-level overview. A more detailed roadmap can be found [here](https://app.mural.co/t/gsa6/m/gsa6/1616102462523/caae527dbaa5eed61a517b0c5039b7541c667da2). As with any agile project, the plan may change as we learn more and iterate.
 
-Based on an iterative, modular approach to building a new G&A system, we have broken out the work into three modules of work.
+## Status: September 2021
+
+18F had been working with Forest Service to prepare this project to be ready for a vendor to begin product development. We focused on user research, experimentation and prototyping to de-risk core functionality. Future product development work should start with a minimum viable implementation of Module 1, drawing on what we learned about user needs and technical architecture.
+
+We are pausing this work to get alignment across Forest Service on:
+
+* The vision for the product
+* The roles and responsibilities for product development.
+
+The present prototyping team is being re-assigned and a reconfigured team will work on these alignment issues. It is possible that that work could lead to revisions of this roadmap to match the new perspectives on product vision and decision making.
 
 ***
+
+Based on an iterative, modular approach to building a new G&A system, we have broken out the work into three modules of work.
 
 
 ## Module 1: G&A Pilot
