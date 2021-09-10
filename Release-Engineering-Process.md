@@ -6,6 +6,9 @@ This document contains:
 - CI/CD Pipeline
 - Code Review Checklist
 
+See also:
+- [Diagram of Release Engineering Process on Mural](https://app.mural.co/t/gsa6/m/gsa6/1629906349964/c1622d2c54103bf1472dbb660e0099af71ef55a1?sender=u4f47cdf98671301519091262)
+
 ## Quality Assurance Surveillance Plan (QASP) and Implementation Details
 
 The following tables list QASP deliverables (from the RFQ Statement of Objectives) and other quality requirements. "Implementation" describes how this quality check will be implemented. "Implementation Status" details whether this check has yet been implemented in the CI/CD pipeline and elsewhere.
@@ -95,12 +98,14 @@ Implementation Status       | **Not yet implemented.**
 
 The CI/CD pipeline runs many of the automated checks specified by the QASP.
 
-[See the CI/CD Pipeline page for more details.](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/CI-CD-Pipeline)
+See the [CI/CD Pipeline page for more details.](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/CI-CD-Pipeline).
+See the [CI/CD diagram on Mural](https://app.mural.co/t/gsa6/m/gsa6/1629906349964/c1622d2c54103bf1472dbb660e0099af71ef55a1?sender=u4f47cdf98671301519091262).
 
-
-**Note:** Some information may be duplicated and out of sync between these two pages.
+**Note:** Some information may be duplicated and out of sync between this page and the CI/CD Pipeline page.
 
 ## Code Review Checklist
+
+Not all checks can be run automatically in CI/CD. Here are other criteria for code review, to be considered before approving and merging code.
 
 - [ ] Does the code meet the provided acceptance criteria? (**Deliverable 1**)
 - [ ] Does the code being submitted include proper tests? If appropriate, does it need unit tests or integration tests? (The overall code coverage check may pass even if the code being submitted isn't properly tested.) (**Deliverable 2**)
