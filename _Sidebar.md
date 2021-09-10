@@ -12,9 +12,9 @@
 * [How work is accepted](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/How-work-is-accepted)
 
 **Tech**
-* [Architecture Decision Records](https://github.com/USDAForestService/NRM-Grants-Agreements/tree/development/decisions/architecture) (GitHub)
-* [Architecture diagram](https://github.com/18F/NRM-Grants-Agreements/wiki/Architecture-diagram)
 * [Platform and Technologies](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Platform-and-Technologies)
+* [Architecture diagram](https://github.com/18F/NRM-Grants-Agreements/wiki/Architecture-diagram)
+* [Architecture Decision Records](https://github.com/USDAForestService/NRM-Grants-Agreements/tree/development/decisions/architecture) (GitHub)
 * [Release Engineering Process](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Release-Engineering-Process)
   * [CI/CD Pipeline](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/CI-CD-Pipeline)
 
