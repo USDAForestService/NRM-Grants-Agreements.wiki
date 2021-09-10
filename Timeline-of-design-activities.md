@@ -21,7 +21,7 @@ As part of our initial Path Analysis, we talked to Program Managers, Cooperators
 * [User role descriptions and needs](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/G&A-User-Roles,-Goals,-and-Needs-Statements)
 
 ### Did we come back to this? 
-Yes! This document informed our Journey Map, product roadmap, and draft RFQ. We continued to learn about needs and pain points in all the worm that followed, and move to a more comprehensive log of user needs [here](https://docs.google.com/spreadsheets/d/1_uhFjs-SaQztfjPYIJ5o6-0AXnJU05AdGzTBcs5U7ak/edit#gid=0).
+Yes! This document informed our Journey Map, product roadmap, and draft RFQ. We continued to learn about needs and pain points in all the worm that followed, and move to a more comprehensive log of user needs 🔒 [here](https://usfs.app.box.com/file/857882969014).
 
 ## January 2021: Journey Map
 In January we drew on data from the interviews and observations that we conducted in December to create a graphical representation of the four key user groups’ experience throughout the lifecycle of a grant or agreement. 
