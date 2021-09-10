@@ -1,10 +1,10 @@
 # Background
 
-Automated checks in the CI pipeline are based off of the [QASP requirements and implementation plan][releases], as detailed in the [Release Engineering Process][releases].
+Automated checks in the CI pipeline are based off of the QASP requirements and implementation plan, as detailed in the [Release Engineering Process page][releases].
 
-Based on [ADR 2](https://github.com/USDAForestService/NRM-Grants-Agreements/discussions/375), we've decided to use the Forest Service Jenkins instance to host CI/CD Continuous Integration & Continuous Delivery.
+Based on [ADR 2](https://github.com/USDAForestService/NRM-Grants-Agreements/discussions/375), we've (just about) decided to use the Forest Service Jenkins instance to host CI/CD (Continuous Integration & Continuous Delivery).
 
-A diagram for the CI/CD and deployment process is available on Mural: [CI/CD Pipeline](https://app.mural.co/t/gsa6/m/gsa6/1629906349964/c1622d2c54103bf1472dbb660e0099af71ef55a1?sender=u4f47cdf98671301519091262).
+See the [CI/CD diagram on Mural](https://app.mural.co/t/gsa6/m/gsa6/1629906349964/c1622d2c54103bf1472dbb660e0099af71ef55a1?sender=u4f47cdf98671301519091262).
 
 # Access & Updates
 
