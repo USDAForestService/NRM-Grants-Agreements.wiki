@@ -28,7 +28,7 @@
 
 **User research**
 * [User roles, goals, and needs](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/G&A-User-Roles,-Goals,-and-Needs-Statements)
-* [Recruiting criteria](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Roles-and-recruiting-criteria)
+* [Recruiting considerations](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Recruiting-considerations)
 * [Journey map](https://github.com/18F/NRM-Grants-Agreements/wiki/User-journey)
 * [August 2021 - Workflow research recap]()
 * [May 2021 - User research report](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/User-research-report-Sprint-7,-May-2021)
