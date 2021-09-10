@@ -30,7 +30,7 @@ Our designs were created based on our initial roadmap and ideas for an MVP. Howe
 * Our work on reviewing proposals starts to explore what the information architecture of an agreement could be. We’ve heard about the tabs being overwhelming, and not knowing what a lot of the stuff is. AND, we’ve heard of G&A specialists going tab by tab through the full agreement
    * What should the IA of an agreement record be at different states?
      * [See current tab structure](https://app.mural.co/t/gsa6/m/gsa6/1621276440616/11492d54e1410f10eac2ec755a6d0428f19c8ab9?sender=christinebath3283)
-     * In our reviewing proposals work ([design 1](https://gsa.invisionapp.com/console/share/WP2YUDA84G/747162918) |  [design 2](https://gsa.invisionapp.com/console/share/WP2YUDA84G/747163032)), we reflected back structures from the proposal creation process. This should be tested further.
+     * In our [reviewing proposals work](https://github.com/USDAForestService/NRM-Grants-Agreements/wiki/Timeline-of-design-activities#august-2021-reviewing-proposals), we reflected back structures from the proposal creation process. This should be tested further.
 * Where is consolidation or relabeling useful? Harmful? 
 
 
