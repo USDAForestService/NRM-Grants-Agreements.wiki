@@ -75,9 +75,9 @@ This new system will:
 
 ## Product vision
 
-We are building a new user-friendly, fully digital, web-based application for USFS cooperators and FS staff across regions and stations to centrally and consistently manage agreements from beginning to end.
+The modernized FS system will improve workflows to reduce the administrative burden of required business processes and focus on program delivery for partners and FS Staff.
 
-It will intuitively guide users through the agreement creation and management process, ensuring that policy requirements are met while helping users find and act on information that is relevant to them so that they can focus on the project needs on the ground. 
+Additional functionality will help partners complete agreement-related administrative tasks so they can easily submit and access information in order to manage their post award administrative functions. 
 
 ## Risks
 
